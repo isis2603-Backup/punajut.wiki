@@ -1,1 +1,1 @@
-[https://api.genmymodel.com/projects/_eCMqoL-OEeWkXZVdRuuz2A/diagrams/_eCNRs7-OEeWkXZVdRuuz2A/jpeg](https://api.genmymodel.com/projects/_eCMqoL-OEeWkXZVdRuuz2A/diagrams/_eCNRs7-OEeWkXZVdRuuz2A/jpeg)
+[UML](https://api.genmymodel.com/projects/_eCMqoL-OEeWkXZVdRuuz2A/diagrams/_eCNRs7-OEeWkXZVdRuuz2A/jpeg)
