@@ -13,9 +13,10 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 * El respeto hacia los demás integrantes del grupo es fundamental.
 * Realizar las actividades semanales.
 * Estar enterado sobre el trabajo realizado.
+* En caso de no poder asistir a una reunión, 
 
 #Tabla De Tareas SEMANA 1
-Actividades                | Duración | Viernes | Sabado | Domingo | Lunes | Martes | Miercoles | Jueves
+Actividades                | Duración | Viernes 22 | Sábado 23 | Domingo 24 | Lunes 25 | Martes 26 | Miércoles 27 | Jueves 28
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
 UML                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
 Talleres Html CSS          |          | Juan P., Sofía | Ricardo, María, Julio, Rafael | | | | |
@@ -37,7 +38,7 @@ Consolidación casos de Uso | 2H (1-3) |         |        | Sofía   |       | T
 Subir el trabajo           |          |         |        |         |       |        | Juan P.   |
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
 
-#Tareas:
+#Distrubución:
 * Página de inicio (creación de usuario) - Juan Pablo Gonzáles
 * Página de crear itinerario - Rafael Cárdenas
 * Página principal de itineraro (buscar continente y ciudad) - Maria Isabel Arévalo
