@@ -33,7 +33,7 @@ Actividades                | Duración | Viernes 29 | Sábado 30 | Domingo 31 | 
 Modelamiento 1 en HTML y CSS del producto                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
 
-#Distrubución:
+#Distribución:
 * Página de inicio (creación de usuario) - Juan Pablo Gonzáles
 * Página de crear itinerario - Rafael Cárdenas
 * Página principal de itineraro (buscar continente y ciudad) - Maria Isabel Arévalo
