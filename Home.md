@@ -25,3 +25,13 @@ Casos de uso               |   1H     |         |        | María   |  Individua
 Consolidación casos de Uso | 2H (1-3) |         |        | Sofía   |       | Todos  | |
 Subir el trabajo           |          |         |        |         |       |        | Juan P.   |
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
+
+#Tareas:
+* Página de inicio (creación de usuario) - Juan Pablo Gonzáles
+* Página de crear itinerario - Rafael Cárdenas
+* Página principal de itineraro (buscar continente y ciudad) - Maria Isabel Arévalo
+* Página visualizar itinerarios - Julio Poveda
+* Página de comunidad - Ricardo Ángel
+* Página de recuerdos - Sofía Hernandez
+
+
