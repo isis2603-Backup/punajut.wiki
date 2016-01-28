@@ -15,7 +15,7 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 * Estar enterado sobre el trabajo realizado.
 * En caso de no poder asistir a una reunión, 
 
-#Tabla De Tareas SEMANA 1
+#Tabla De Tareas SEMANA 1 - ENERO
 Actividades                | Duración | Viernes 22 | Sábado 23 | Domingo 24 | Lunes 25 | Martes 26 | Miércoles 27 | Jueves 28
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
 UML                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
@@ -27,8 +27,8 @@ Subir el trabajo           |          |         |        |         |       |    
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
 ----
 
-#Tabla De Tareas SEMANA 2
-Actividades                | Duración | Viernes | Sabado | Domingo | Lunes | Martes | Miercoles | Jueves
+#Tabla De Tareas SEMANA 2 - ENERO/FEBRERO
+Actividades                | Duración | Viernes 29 | Sábado 30 | Domingo 31 | Lunes 1 | Martes 2 | Miércoles 3 | Jueves 4
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
 UML                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
 Talleres Html CSS          |          | Juan P., Sofía | Ricardo, María, Julio, Rafael | | | | |
