@@ -30,12 +30,7 @@ Planear siguiente semana   |    1H    |         |        |         |       |    
 #Tabla De Tareas SEMANA 2 - ENERO/FEBRERO
 Actividades                | Duración | Viernes 29 | Sábado 30 | Domingo 31 | Lunes 1 | Martes 2 | Miércoles 3 | Jueves 4
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
-UML                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
-Talleres Html CSS          |          | Juan P., Sofía | Ricardo, María, Julio, Rafael | | | | |
-Consolidación UML          | 2H (1-3) |         |        | Todos   | | | |
-Casos de uso               |   1H     |         |        | María   |  Individual (Todos)| | |                  
-Consolidación casos de Uso | 2H (1-3) |         |        | Sofía   |       | Todos  | |
-Subir el trabajo           |          |         |        |         |       |        | Juan P.   |
+Modelamiento 1 en HTML y CSS del producto                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
 
 #Distrubución:
