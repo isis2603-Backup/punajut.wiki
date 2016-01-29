@@ -1,6 +1,6 @@
 #PUNAJUT
 Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
-#Miembros:
+## Miembros:
 * Rafael Cardenas Gasca - código:201413747
 * Ricardo Andrés Ángel Villadiego - código: 201423057 (LIDER DE SOPORTE)
 * Julio Andrés Poveda Gómez - código: 201424179
@@ -8,18 +8,18 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 * Sofia Hernandez - código: 201414100
 * Maria Isabel Arévalo - código:201415326
  
-#Reglas del grupo
+## Reglas del grupo
 * El respeto hacia los demás integrantes del grupo es fundamental.
 * Realizar las actividades semanales.
 * Estar enterado sobre el trabajo realizado.
 * En caso de no poder asistir a una reunión, comentarle al líder y enterarse de todo lo que ocurrió en la reunión.
 
-#Objetivos del grupo
+## Objetivos del grupo
 Éstos son nuestros objetivos:
 * Realizar una etapa de análisis detallada, con el fin de poder realizar un producto de calidad.
 
-# Cronograma de trabajo
-## SEMANA 1 - 22-28 DE ENERO
+## Cronograma de trabajo
+### SEMANA 1 - 22-28 DE ENERO
 Actividades                | Duración | Viernes 22 | Sábado 23 | Domingo 24 | Lunes 25 | Martes 26 | Miércoles 27 | Jueves 28
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
 UML                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
@@ -30,13 +30,13 @@ Consolidación casos de Uso | 2H (1-3) |         |        | Sofía   |       | T
 Subir el trabajo           |          |         |        |         |       |        | Juan P.   |
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
 
-## SEMANA 2 - 29 DE ENERO - 4 DE FEBRERO
+### SEMANA 2 - 29 DE ENERO - 4 DE FEBRERO
 Actividades                | Duración | Viernes 29 | Sábado 30 | Domingo 31 | Lunes 1 | Martes 2 | Miércoles 3 | Jueves 4
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
  Escribir en HTML y CSS la página principal de `misvacaciones`                       |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
 
-#Tareas:
+## Tareas:
 Para la semana del 1 de Febrero, la principal tarea para todos los integrantes del grupo es escribir el código en HTML y CSS de la parte de la página web  que a cada uno le corresponde usando HTML y CSS. Ésta es la forma en la que se distribuyó:
 
 * Página de inicio (creación de usuario) - Juan Pablo Gonzáles
