@@ -37,7 +37,7 @@ Actividades                | Duración | Viernes 29 | Sábado 30 | Domingo 31 | 
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
 
 ## Tareas:
-Para la semana del 1 de Febrero, la principal tarea para todos los integrantes del grupo es escribir el código en HTML y CSS de la parte de la página web  que a cada uno le corresponde usando HTML y CSS. Ésta es la forma en la que se distribuyó:
+Para la semana del 1 de Febrero, la principal tarea para todos los integrantes del grupo es escribir el código en HTML y CSS de la parte de la página web que a cada uno se le asignó:
 
 * Página de inicio (creación de usuario) - Juan Pablo Gonzáles
 * Página de crear itinerario - Rafael Cárdenas
