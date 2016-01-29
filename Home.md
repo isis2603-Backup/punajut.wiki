@@ -30,13 +30,15 @@ Consolidación casos de Uso | 2H (1-3) |         |        | Sofía   |       | T
 Subir el trabajo           |          |         |        |         |       |        | Juan P.   |
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
 
-## SEMANA 2 - 29 DE ENERO-4 DE FEBRERO
+## SEMANA 2 - 29 DE ENERO - 4 DE FEBRERO
 Actividades                | Duración | Viernes 29 | Sábado 30 | Domingo 31 | Lunes 1 | Martes 2 | Miércoles 3 | Jueves 4
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
 Modelamiento 1 en HTML y CSS del producto                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
 
-#Distribución:
+#Tareas:
+Para la semana del 1 de Febrero, la principal tarea para todos los integrantes del grupo es estructurar la parte de la página web que a cada uno le corresponde usando HTML y CSS. Ésta es la forma en la que se distribuyeron las subpáginas:
+
 * Página de inicio (creación de usuario) - Juan Pablo Gonzáles
 * Página de crear itinerario - Rafael Cárdenas
 * Página principal de itineraro (buscar continente y ciudad) - Maria Isabel Arévalo
