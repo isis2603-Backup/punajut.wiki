@@ -19,7 +19,7 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 * Realizar una etapa de análisis detallada, con el fin de poder realizar un producto de calidad.
 
 # Cronograma de trabajo
-## Tabla De Tareas SEMANA 1 - ENERO
+## Tabla De Tareas SEMANA 1 - 22-28 DE ENERO
 Actividades                | Duración | Viernes 22 | Sábado 23 | Domingo 24 | Lunes 25 | Martes 26 | Miércoles 27 | Jueves 28
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
 UML                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
@@ -30,7 +30,7 @@ Consolidación casos de Uso | 2H (1-3) |         |        | Sofía   |       | T
 Subir el trabajo           |          |         |        |         |       |        | Juan P.   |
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
 ***
-#Tabla De Tareas SEMANA 2 - ENERO/FEBRERO
+#Tabla De Tareas SEMANA 2 - 29 DE ENERO-4 DE FEBRERO
 Actividades                | Duración | Viernes 29 | Sábado 30 | Domingo 31 | Lunes 1 | Martes 2 | Miércoles 3 | Jueves 4
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
 Modelamiento 1 en HTML y CSS del producto                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
