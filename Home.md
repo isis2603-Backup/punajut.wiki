@@ -18,8 +18,7 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 Éstos son nuestros objetivos:
 * Realizar una etapa de análisis detallada, con el fin de poder realizar un producto de calidad.
 
-***
-#CRONOGRAMA DE TRABAJO
+# Cronograma de trabajo
 #Tabla De Tareas SEMANA 1 - ENERO
 Actividades                | Duración | Viernes 22 | Sábado 23 | Domingo 24 | Lunes 25 | Martes 26 | Miércoles 27 | Jueves 28
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
