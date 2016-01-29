@@ -10,9 +10,9 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
  
 ## Reglas del grupo
 * El respeto hacia los demás integrantes del grupo es fundamental.
-* Realizar las actividades semanales.
-* Estar enterado sobre el trabajo realizado.
-* En caso de no poder asistir a una reunión, comentarle al líder y enterarse de todo lo que ocurrió en la reunión.
+* Cada integrante es responsable de realizar las tareas semanales programadas
+* En caso de no poder asistir a una reunión, la persona debe comentarle al líder y enterarse de todo lo que ocurrió en la reunión.
+* Se realizarán reuniones semanales para compartir los avances en el proyecto.
 
 ## Objetivos del grupo
 Éstos son nuestros objetivos:
