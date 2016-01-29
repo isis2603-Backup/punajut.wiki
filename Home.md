@@ -33,15 +33,15 @@ Planear siguiente semana   |    1H    |         |        |         |       |    
 ## SEMANA 2 - 29 DE ENERO - 4 DE FEBRERO
 Actividades                | Duración | Viernes 29 | Sábado 30 | Domingo 31 | Lunes 1 | Martes 2 | Miércoles 3 | Jueves 4
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
-Modelamiento 1 en HTML y CSS del producto                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
+ Escribir en HTML y CSS la página principal de `misvacaciones`                       |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
 
 #Tareas:
-Para la semana del 1 de Febrero, la principal tarea para todos los integrantes del grupo es estructurar la parte de la página web que a cada uno le corresponde usando HTML y CSS. Ésta es la forma en la que se distribuyeron las subpáginas:
+Para la semana del 1 de Febrero, la principal tarea para todos los integrantes del grupo es escribir el código en HTML y CSS de la parte de la página web  que a cada uno le corresponde usando HTML y CSS. Ésta es la forma en la que se distribuyó:
 
 * Página de inicio (creación de usuario) - Juan Pablo Gonzáles
 * Página de crear itinerario - Rafael Cárdenas
-* Página principal de itineraro (buscar continente y ciudad) - Maria Isabel Arévalo
+* Página principal de itinerario (buscar continente y ciudad) - Maria Isabel Arévalo
 * Página visualizar itinerarios - Julio Poveda
 * Página de comunidad - Ricardo Ángel
 * Página de recuerdos - Sofía Hernandez
