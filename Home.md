@@ -2,19 +2,24 @@
 Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 ##Miembros:
 * Rafael Cardenas Gasca - código:201413747
-* Ricardo Andrés Ángel Villadiego - código: 201423057
+* Ricardo Andrés Ángel Villadiego - código: 201423057 (LIDER DE SOPORTE)
 * Julio Andrés Poveda Gómez - código: 201424179
-* Juan Pablo Gonzalez P. - código:201424703
+* Juan Pablo Gonzalez P. - código:201424703 (LIDER)
 * Sofia Hernandez - código: 201414100
-* Maria Isabel Arevalo - código:201415326
+* Maria Isabel Arévalo - código:201415326
  
-
 #Reglas del Grupo
 * El respeto hacia los demás integrantes del grupo es fundamental.
 * Realizar las actividades semanales.
 * Estar enterado sobre el trabajo realizado.
-* En caso de no poder asistir a una reunión, 
+* En caso de no poder asistir a una reunión, comentarle al líder y enterarse de todo lo que ocurrió en la reunión.
 
+#Objetivos del Grupo
+Éstos son nuestros objetivos:
+* Realizar una etapa de análisis detallada, con el fin de poder realizar un producto de calidad.
+
+***
+#**CRONOGRAMA DE TRABAJO**
 #Tabla De Tareas SEMANA 1 - ENERO
 Actividades                | Duración | Viernes 22 | Sábado 23 | Domingo 24 | Lunes 25 | Martes 26 | Miércoles 27 | Jueves 28
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
@@ -25,8 +30,7 @@ Casos de uso               |   1H     |         |        | María   |  Individua
 Consolidación casos de Uso | 2H (1-3) |         |        | Sofía   |       | Todos  | |
 Subir el trabajo           |          |         |        |         |       |        | Juan P.   |
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
-----
-
+***
 #Tabla De Tareas SEMANA 2 - ENERO/FEBRERO
 Actividades                | Duración | Viernes 29 | Sábado 30 | Domingo 31 | Lunes 1 | Martes 2 | Miércoles 3 | Jueves 4
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
