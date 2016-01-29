@@ -8,18 +8,18 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 * Sofia Hernandez - código: 201414100
 * Maria Isabel Arévalo - código:201415326
  
-#Reglas del Grupo
+#Reglas del grupo
 * El respeto hacia los demás integrantes del grupo es fundamental.
 * Realizar las actividades semanales.
 * Estar enterado sobre el trabajo realizado.
 * En caso de no poder asistir a una reunión, comentarle al líder y enterarse de todo lo que ocurrió en la reunión.
 
-#Objetivos del Grupo
+#Objetivos del grupo
 Éstos son nuestros objetivos:
 * Realizar una etapa de análisis detallada, con el fin de poder realizar un producto de calidad.
 
 # Cronograma de trabajo
-## Tabla De Tareas SEMANA 1 - 22-28 DE ENERO
+## SEMANA 1 - 22-28 DE ENERO
 Actividades                | Duración | Viernes 22 | Sábado 23 | Domingo 24 | Lunes 25 | Martes 26 | Miércoles 27 | Jueves 28
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
 UML                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
@@ -29,8 +29,8 @@ Casos de uso               |   1H     |         |        | María   |  Individua
 Consolidación casos de Uso | 2H (1-3) |         |        | Sofía   |       | Todos  | |
 Subir el trabajo           |          |         |        |         |       |        | Juan P.   |
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
-***
-#Tabla De Tareas SEMANA 2 - 29 DE ENERO-4 DE FEBRERO
+
+## SEMANA 2 - 29 DE ENERO-4 DE FEBRERO
 Actividades                | Duración | Viernes 29 | Sábado 30 | Domingo 31 | Lunes 1 | Martes 2 | Miércoles 3 | Jueves 4
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
 Modelamiento 1 en HTML y CSS del producto                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
