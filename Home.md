@@ -1,6 +1,6 @@
 #PUNAJUT
 Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
-##Miembros:
+#Miembros:
 * Rafael Cardenas Gasca - código:201413747
 * Ricardo Andrés Ángel Villadiego - código: 201423057 (LIDER DE SOPORTE)
 * Julio Andrés Poveda Gómez - código: 201424179
@@ -19,7 +19,7 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 * Realizar una etapa de análisis detallada, con el fin de poder realizar un producto de calidad.
 
 # Cronograma de trabajo
-#Tabla De Tareas SEMANA 1 - ENERO
+## Tabla De Tareas SEMANA 1 - ENERO
 Actividades                | Duración | Viernes 22 | Sábado 23 | Domingo 24 | Lunes 25 | Martes 26 | Miércoles 27 | Jueves 28
 :---------------------:|:--------:|:-------:|:------:|:-------:|:-----:|:------:|:---------:|:--------:
 UML                        |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
