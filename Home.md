@@ -58,7 +58,37 @@ Para la semana del 1 de Febrero, la principal tarea para todos los integrantes d
 ### 2. Diagrama de casos de uso
 Nuestro grupo identificó los siguientes casos de uso:
 
-* Crear un itinerario:
+* Iniciar sesión (JUAN PABLO):
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
+
+Adjuntar borrador de pantalla
+
+* Editar perfil (JUAN PABLO):
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
+
+Adjuntar borrador de pantalla
+
+* Crear un itinerario (RICARDO):
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
@@ -148,7 +178,7 @@ Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
-* Calificar una actividad
+* Calificar una actividad (MARÍA)
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
@@ -163,7 +193,22 @@ Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
-* Añadir recuerdo
+* Añadir recuerdo (SOFÍA)
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
+
+Adjuntar borrador de pantalla
+
+* Ver otros itinerarios (SOFÍA)
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
