@@ -103,22 +103,7 @@ Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
-* Ver información detallada de un itinerario
-
-Definición Caso de Uso |      |  
-:---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
-Caminos de excepción: |                 |
-
-Adjuntar borrador de pantalla
-
-* Editar un itinerario
+* Editar un itinerario (RICARDO)
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
