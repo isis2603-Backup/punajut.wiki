@@ -53,5 +53,6 @@ Para la semana del 1 de Febrero, la principal tarea para todos los integrantes d
 
 ## DOCUMENTACIÓN DEL PROYECTO
 ### 1. UML consolidado
+[UML consolidado](https://api.genmymodel.com/projects/_eCMqoL-OEeWkXZVdRuuz2A/diagrams/_eCNRs7-OEeWkXZVdRuuz2A/jpeg)
 
 ### 2. Diagrama de casos de uso
