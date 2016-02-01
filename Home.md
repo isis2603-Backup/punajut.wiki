@@ -64,5 +64,5 @@ Nuestro grupo identificó los siguientes casos de uso:
 * Agregar una ciudad a un itinerario
 * Agregar un evento a un itinerario
 * Calificar una actividad
-* Añadir recuero
+* Añadir recuerdo
 
