@@ -70,6 +70,8 @@ Curso básico de eventos: |1. ...                 |
 Postcondición: |                 | 
 Caminos de excepción: |                 |
 
+Adjuntar borrador de pantalla
+
 * Ver información detallada de un itinerario
 
 Definición Caso de Uso |      |  
@@ -82,6 +84,8 @@ Curso básico de eventos: |1. ...                 |
                          |2. ...                 | 
 Postcondición: |                 | 
 Caminos de excepción: |                 |
+
+Adjuntar borrador de pantalla
 
 * Editar un itinerario
 
@@ -96,6 +100,8 @@ Curso básico de eventos: |1. ...                 |
 Postcondición: |                 | 
 Caminos de excepción: |                 |
 
+Adjuntar borrador de pantalla
+
 * Eliminar un itinerario
 
 Definición Caso de Uso |      |  
@@ -108,6 +114,8 @@ Curso básico de eventos: |1. ...                 |
                          |2. ...                 | 
 Postcondición: |                 | 
 Caminos de excepción: |                 |
+
+Adjuntar borrador de pantalla
 
 * Agregar una ciudad a un itinerario
 
@@ -122,6 +130,8 @@ Curso básico de eventos: |1. ...                 |
 Postcondición: |                 | 
 Caminos de excepción: |                 |
 
+Adjuntar borrador de pantalla
+
 * Agregar un evento a un itinerario
 
 Definición Caso de Uso |      |  
@@ -134,6 +144,8 @@ Curso básico de eventos: |1. ...                 |
                          |2. ...                 | 
 Postcondición: |                 | 
 Caminos de excepción: |                 |
+
+Adjuntar borrador de pantalla
 
 * Calificar una actividad
 
@@ -148,6 +160,8 @@ Curso básico de eventos: |1. ...                 |
 Postcondición: |                 | 
 Caminos de excepción: |                 |
 
+Adjuntar borrador de pantalla
+
 * Añadir recuerdo
 
 Definición Caso de Uso |      |  
@@ -160,4 +174,7 @@ Curso básico de eventos: |1. ...                 |
                          |2. ...                 | 
 Postcondición: |                 | 
 Caminos de excepción: |                 |
+
+Adjuntar borrador de pantalla
+
 
