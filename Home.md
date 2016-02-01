@@ -20,6 +20,7 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 
 Éstos son nuestro objetivos para el ciclo 1:
 * Identificar y especificar los requerimientos funcionales y no funcionales del enunciado del proyecto.
+* Documentar los casos de uso del producto.
 
 
 
