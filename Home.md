@@ -118,37 +118,7 @@ Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
-* Eliminar un itinerario
-
-Definición Caso de Uso |      |  
-:---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
-Caminos de excepción: |                 |
-
-Adjuntar borrador de pantalla
-
-* Agregar una ciudad a un itinerario
-
-Definición Caso de Uso |      |  
-:---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
-Caminos de excepción: |                 |
-
-Adjuntar borrador de pantalla
-
-* Agregar un evento a un itinerario
+* Eliminar un itinerario (RICARDO)
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
@@ -164,6 +134,21 @@ Caminos de excepción: |                 |
 Adjuntar borrador de pantalla
 
 * Calificar una actividad (MARÍA)
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
+
+Adjuntar borrador de pantalla
+
+* Buscar actividad (MARÍA)
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
