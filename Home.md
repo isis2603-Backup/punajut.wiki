@@ -51,4 +51,7 @@ Para la semana del 1 de Febrero, la principal tarea para todos los integrantes d
 * Página de comunidad - Ricardo Ángel
 * Página de recuerdos - Sofía Hernandez
 
+## DOCUMENTACIÓN DEL PROYECTO
+### 1. UML consolidado
 
+### 2. Diagrama de casos de uso
