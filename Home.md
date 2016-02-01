@@ -178,4 +178,18 @@ Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
+* Opinar sobre una actividad
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
+
+Adjuntar borrador de pantalla
 
