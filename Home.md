@@ -59,6 +59,7 @@ Para la semana del 1 de Febrero, la principal tarea para todos los integrantes d
 Nuestro grupo identificó los siguientes casos de uso:
 
 * Crear un itinerario:
+
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
 Nombre caso de uso: |                 | 
