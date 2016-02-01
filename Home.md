@@ -16,7 +16,7 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 
 ## Objetivos del grupo
 Éste es nuestro objetivo del proyecto:
-* Realizar una etapa de análisis detallada, con el fin de poder realizar un producto de calidad.
+* Realizar un producto de calidad siguiendo el proceso de desarrollo de software expuesto en clase (análisis, diseño, construcción).
 
 Éstos son nuestro objetivos para el ciclo 1:
 * Identificar y especificar los requerimientos funcionales y no funcionales del enunciado del proyecto.
