@@ -57,5 +57,12 @@ Para la semana del 1 de Febrero, la principal tarea para todos los integrantes d
 
 ### 2. Diagrama de casos de uso
 Nuestro grupo identificó los siguientes casos de uso:
-
+* Crear un itinerario
+* Ver información detallada de un itinerario
+* Editar un itinerario
+* Eliminar un itinerario
+* Agregar una ciudad a un itinerario
+* Agregar un evento a un itinerario
+* Calificar una actividad
+* Añadir recuero
 
