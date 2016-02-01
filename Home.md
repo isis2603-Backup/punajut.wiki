@@ -194,6 +194,21 @@ Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
+* Ver timeline (RAFAEL)
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
+
+Adjuntar borrador de pantalla
+
 * Ver itinerario como mapa (RAFAEL)
 
 Definición Caso de Uso |      |  
@@ -209,7 +224,7 @@ Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
-* Opinar sobre una actividad
+* Comentar sobre una actividad (JULIO)
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
