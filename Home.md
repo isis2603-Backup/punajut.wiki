@@ -58,6 +58,7 @@ Para la semana del 1 de Febrero, la principal tarea para todos los integrantes d
 ### 2. Diagrama de casos de uso
 Nuestro grupo identificó los siguientes casos de uso:
 
+* Crear un itinerario:
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
 Nombre caso de uso: |                 | 
@@ -66,18 +67,97 @@ Resumen:|                 |
 Precondición|                 | 
 Curso básico de eventos: |1. ...                 | 
                          |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
 
-
-
-
-
-
-* Crear un itinerario
 * Ver información detallada de un itinerario
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
+
 * Editar un itinerario
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
+
 * Eliminar un itinerario
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
+
 * Agregar una ciudad a un itinerario
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
+
 * Agregar un evento a un itinerario
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
+
 * Calificar una actividad
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
+
 * Añadir recuerdo
+
+Definición Caso de Uso |      |  
+:---------------------:|:--------:|
+Nombre caso de uso: |                 | 
+Actor: |                 | 
+Resumen:|                 | 
+Precondición|                 | 
+Curso básico de eventos: |1. ...                 | 
+                         |2. ...                 | 
+Postcondición: |                 | 
+Caminos de excepción: |                 |
 
