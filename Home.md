@@ -41,7 +41,7 @@ Actividades                | Duración | Viernes 29 | Sábado 30 | Domingo 31 | 
  Escribir en HTML y CSS la página principal de `misvacaciones`                       |     1H   | Ricardo, Juan P., Sofía, Julio, Rafael | Maria | | | | |   
 Planear siguiente semana   |    1H    |         |        |         |       |        |           | Todos
 
-## Tareas:
+## Descripción tareas semanales:
 Para la semana del 1 de Febrero, la principal tarea para todos los integrantes del grupo es escribir el código en HTML y CSS de la parte de la página web que a cada uno se le asignó:
 
 * Página de inicio (creación de usuario) - Juan Pablo Gonzáles
