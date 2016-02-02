@@ -240,4 +240,4 @@ Postcondición: |El sistema refresca el foro de comentarios con lo que escribió
 Caminos de excepción: |1. Si el usuario no escribe caracteres válidos en el campo de texto (no se aceptan símbolos especiales y números), se desplegará un mensaje en la pantalla informándole que debe escribir caracteres válidos.|
  |2. Si el usuario escribe más de 100 palabras, se desplegará un mensaje en la pantalla informándole que se extendió del límite de palabras permitidas.                 | 
 
-[UML consolidado](https://api.genmymodel.com/projects/_Fnp14MRFEeW5d911SSL6xw/diagrams/_Fnqc8sRFEeW5d911SSL6xw/jpeg)
+[Diagrama caso de uso - comentar sobre una actividad](https://api.genmymodel.com/projects/_Fnp14MRFEeW5d911SSL6xw/diagrams/_Fnqc8sRFEeW5d911SSL6xw/jpeg)
