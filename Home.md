@@ -228,13 +228,16 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
-Caminos de excepción: |                 |
+Nombre caso de uso: | Comentar sobre una actividad                 | 
+Actor: | Usuario                 | 
+Resumen:| El usuario selecciona una actividad de un itinerario, y luego escribe su comentario en el campo de texto localizado abajo de la descripción de la actividad. Para finalizar, el usuario oprime el botón enviar.                 | 
+Precondición| El usuario debe haber registrado la actividad que quiere comentar en uno de sus itinerarios.                 | 
+Curso básico de eventos: |1. El usuario selecciona una actividad de uno de sus itinerarios.
+2. El usuario escribe en el campo de texto que se encuentra abajo de la descripción de la actividad.
+3. El usuario oprime el botón enviar.
+4. El sistema actualiza el foro de comentarios.                 | 
+Postcondición: | El sistema refresca el foro de comentarios con lo que escribió el usuario de la actividad seleccionada.             | 
+Caminos de excepción: | 1. Punto 1: Si el usuario no escribe caracteres válidos en el campo de texto (no se aceptan símbolos especiales y números), se desplegará un mensaje en la pantalla informándole al usuario que debe escribir caracteres válidos.
+                |
 
 Adjuntar borrador de pantalla
