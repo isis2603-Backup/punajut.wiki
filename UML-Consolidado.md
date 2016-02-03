@@ -1,2 +1,3 @@
-Por corregir.
+Por corregir. Falta una clase (es una clase por persona y no cuentan enumeraciones). La clase Recuerdo debe tener una asociación con Itinerario (un recuerdo es de un itinerario ya hecho). Las dos últimas asociaciones de la clase Cliente con la clase Itinerario no son claras (se recomienda quitarlas).
+
 ![UML Consolidado](https://api.genmymodel.com/projects/_eCMqoL-OEeWkXZVdRuuz2A/diagrams/_eCNRs7-OEeWkXZVdRuuz2A/jpeg)
