@@ -63,29 +63,45 @@ Nuestro grupo identificó los siguientes casos de uso:
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
-Caminos de excepción: |                 |
+Nombre caso de uso: |   LogIn              | 
+Actor: |        Usuario      | 
+Resumen:|     El usuario entra a sus cuenta de GoTravel       | 
+Precondición|       Debe tener una cuenta       | 
+Curso básico de eventos: |1. Escribe la informacion solicitada        | 
+                         |2. Se cambia la pestana para que se muestre el profile de la persona     | 
+Postcondición: |       no tiene       | 
+Caminos de excepción: |     puede que la cuenta no exista o que el usuario olvide la clave        |
 
-Adjuntar borrador de pantalla
+
+
 
 * Editar perfil (JUAN PABLO):
 
+Definición Caso de Uso |       |  
+:---------------------:|:--------:|
+Nombre caso de uso: |     SignUp       | 
+Actor: |     Usuario      | 
+Resumen:|      crea una cuenta      | 
+Precondición|       tener email       | 
+Curso básico de eventos: |1. llenar los datos solicitados        | 
+                         |2. enviar los datos para que el sistema los guarde      | 
+Postcondición: |      iniciar sesion        | 
+Caminos de excepción: |      email invlido o que algun campo falte por llenar       |
+
+Adjuntar borrador de pantalla
+
+* Crear un itinerario (JUAN PABLO):
+
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
-Caminos de excepción: |                 |
+Nombre caso de uso: |     Editar Perfil        | 
+Actor: |      Usuario       | 
+Resumen:|       cambia ciertos aspectos de la informacion personal como lo es la foto de perfil     | 
+Precondición|     Debe tener una cuenta        | 
+Curso básico de eventos: |1. selecciona la opcion de editar perfil       | 
+                         |2. cambia la informacion y guarda, de lo contrario se deja en el estado incial      | 
+Postcondición: |    se cambia la informacion      | 
+Caminos de excepción: |   no se pudo cambiar la inormacion porque hubo un problema o no era valido    |
 
 Adjuntar borrador de pantalla
 
