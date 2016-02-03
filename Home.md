@@ -107,15 +107,15 @@ Adjuntar borrador de pantalla
 
 * Crear un itinerario (RICARDO):
 
-Definición Caso de Uso |      |  
+Definición Caso de Uso |    editar itinerario  |  
 :---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
+Nombre caso de uso: |    Editar Itinerario             | 
+Actor: |    Viajero             | 
+Resumen:|          El viajero puede editar un itinerario       | 
+Precondición|   EL itinerario ya existe              | 
+Curso básico de eventos: |1. El viajero presiona el botón de editar itinerario                 | 
+                         |2. El viajero puede añadir elementos adicionales al itinerario o eliminar elementos o cambiarlos                 | 
+Postcondición: |        El itinerario ha sido editado         | 
 Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
@@ -124,13 +124,13 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
+Nombre caso de uso: |  Crear nuevo itinerario    | 
+Actor: |    Viajero             | 
+Resumen:|           EL usuario crea un nuevo itinerario      | 
+Precondición|   El usuario existe   | 
+Curso básico de eventos: |1. El usuario presiona el botón de crear itinerario                | 
+                         |2. EL usuario agrega eventos en una linea de tiempo             | 
+Postcondición: |    El usuario tiene un itinerario más añadido            | 
 Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
@@ -139,13 +139,13 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
+Nombre caso de uso: |      Eliminar itinerario           | 
+Actor: |           viajero      | 
+Resumen:|              El viajero puede eliminar un itinerario   | 
+Precondición|              El itinerario existe   | 
+Curso básico de eventos: |1. EL viajero presiona el botón de eliminar itinerario                 | 
                          |2. ...                 | 
-Postcondición: |                 | 
+Postcondición: |           el itinerario ha sido eliminado       | 
 Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
