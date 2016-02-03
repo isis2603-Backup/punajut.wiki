@@ -27,9 +27,9 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 ## Cronograma de actividades
 [Cronograma de actividades](Cronograma actividades)
 
-## Por hacer:
+## Tareas:
 1. **Responsable:** lider de desarrollo y también los otros integrantes del grupo.
-   **Tarea:** Corregir UML consolidado (falta una clase, es una clase por persona, revisar asociaciones)
+   **Tarea:** Corregir UML consolidado (falta una clase, es una clase por persona, revisar asociaciones).
 2. **Responsable:** María y Sofía.
    **Tarea:** Completar casos de uso.
 3. **Responsable:** todos.
@@ -40,6 +40,8 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
      * Página visualizar itinerarios - Julio Poveda
      * Página de comunidad - Ricardo Ángel
      * Página de recuerdos - Sofía Hernandez
+4. **Responsable:** todos.
+   **Tarea:** Realizar los talleres de Git.
 
 ## DOCUMENTACIÓN DEL PROYECTO
 ### 1. UML consolidado
