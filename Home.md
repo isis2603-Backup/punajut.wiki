@@ -28,16 +28,17 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 [Cronograma de actividades](Cronograma actividades)
 
 ## Por hacer:
-1. Corregir UML consolidado
+1. Corregir UML consolidado (falta una clase, es una clase por persona, revisar asociaciones)
+Responsable: lider de desarrollo y también los otros integrantes del grupo.
 2. Faltan personas por completar sus casos de uso
-3. Para la semana 3 (28 de Enero al 4 de Febrero), la principal tarea para todos los integrantes del grupo es escribir el código en HTML y CSS de la parte de la página web que a cada uno se le asignó:
+3. Escribir el código en HTML y CSS de la parte de la página web que a cada uno se le asignó:
 
-* Página de inicio (creación de usuario) - Juan Pablo Gonzáles
-* Página de crear itinerario - Rafael Cárdenas
-* Página principal de itinerario (buscar continente y ciudad) - Maria Isabel Arévalo
-* Página visualizar itinerarios - Julio Poveda
-* Página de comunidad - Ricardo Ángel
-* Página de recuerdos - Sofía Hernandez
+  * Página de inicio (creación de usuario) - Juan Pablo Gonzáles
+  * Página de crear itinerario - Rafael Cárdenas
+  * Página principal de itinerario (buscar continente y ciudad) - Maria Isabel Arévalo
+  * Página visualizar itinerarios - Julio Poveda
+  * Página de comunidad - Ricardo Ángel
+  * Página de recuerdos - Sofía Hernandez
 
 ## DOCUMENTACIÓN DEL PROYECTO
 ### 1. UML consolidado
