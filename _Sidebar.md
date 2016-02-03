@@ -1,2 +1,1 @@
 # Contenido
-# Cronograma de tareas
