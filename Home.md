@@ -41,6 +41,10 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
      * Página de comunidad - Ricardo Ángel
      * Página de recuerdos - Sofía Hernandez
 4. **Responsable:** todos.
+   **Tarea:** Unir prototipo.
+5. **Responsable:** todos.
+   **Tarea:** Preparar la presentación del prototipo.
+6. **Responsable:** todos.
    **Tarea:** Realizar los talleres de Git.
 
 ## DOCUMENTACIÓN DEL PROYECTO
