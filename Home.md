@@ -28,7 +28,7 @@ Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 [Cronograma de actividades](Cronograma actividades)
 
 ## Descripción tareas semanales:
-Para la semana del 1 de Febrero, la principal tarea para todos los integrantes del grupo es escribir el código en HTML y CSS de la parte de la página web que a cada uno se le asignó:
+Para la semana 3 (28 de Enero al 4 de Febrero), la principal tarea para todos los integrantes del grupo es escribir el código en HTML y CSS de la parte de la página web que a cada uno se le asignó:
 
 * Página de inicio (creación de usuario) - Juan Pablo Gonzáles
 * Página de crear itinerario - Rafael Cárdenas
