@@ -214,14 +214,14 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
-Caminos de excepción: |                 |
+Nombre caso de uso: |       ver timeline          | 
+Actor: |     usuario            | 
+Resumen:|     El usuario selecciona un itinerario y puede ver este itinerario como una linea de tiempo.            | 
+Precondición|    El usuario debe haber creado un itinerario.             | 
+Curso básico de eventos: |1. El usuario selecciona un itinerario                | 
+                         |2. el usuario selecciona la opción de ver timeLine               | 
+Postcondición: |      El sistema actualiza el timeLine cada vez que se hacen cambios en el itinerario al que pertenece el timeLine.           | 
+Caminos de excepción: |     1. si el usuario no ha creado un itinerario no puede observar ningún timeLine             |
 
 Adjuntar borrador de pantalla
 
@@ -229,14 +229,16 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
-Caminos de excepción: |                 |
+Nombre caso de uso: |    Ver itinerario en mapa             | 
+Actor: |         Usuario        | 
+Resumen:|       El usuario puede observar todos los eventos y actividades que se encuentran en su itinerario en una mapa de google.           | 
+Precondición|    El usuario debe haber creado un itinerario y haber registrado 1 o mas actividades | 
+Curso básico de eventos: |1.el usuario selecciona un itinerario                 | 
+                         |2.el usuario agrega una actividad al itinerario                | 
+|3.el sistema actualiza el mapa          | 
+|4.el usuario observa la localización de su evento o actividad en el mapa          | 
+Postcondición: |       El sistema   actualiza el mapa cada vez que se agregue una actividad al itinerario        | 
+Caminos de excepción: |         El usuario supera la cantidad de puntos que ofrece el Api de google Maps        |
 
 Adjuntar borrador de pantalla
 
