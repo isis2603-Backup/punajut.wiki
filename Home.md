@@ -10,14 +10,6 @@ Juan Pablo González P.  |201424703|Líder|172.24.100.216|jp.gonzalez14|
 Sofia Hernandez   |201414100|Lider de desarrollo|172.24.100.217	|ls.hernandez10| 
 Maria Isabel Arévalo  |201415326|Lider de planeación|172.24.99.233|mi.arevalo10| 
  
-
-* Rafael Cardenas Gasca - código:201413747 (LIDER DE DISEÑO)
-* Ricardo Andrés Ángel Villadiego - código: 201423057 (LIDER DE SOPORTE)
-* Julio Andrés Poveda Gómez - código: 201424179 (LIDER DE CALIDAD)
-* Juan Pablo Gonzalez P. - código:201424703 (LIDER)
-* Sofia Hernandez - código: 201414100 (LIDER DE DESARROLLO)
-* Maria Isabel Arévalo - código:201415326 (LIDER DE PLANEACION)
- 
 ## Reglas del grupo
 * El respeto hacia los demás integrantes del grupo es fundamental.
 * Cada integrante es responsable de realizar las tareas semanales programadas.
