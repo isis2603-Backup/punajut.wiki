@@ -1,6 +1,10 @@
 #PUNAJUT
 Grupo de trabajo de la clase de Desarrollo de Software en Equipo 2016-1.
 ## Miembros:
+Nombre                | Código | Rol | MV | Login | 
+:---------------------:|:--------:|:-------:|:------:|
+Rafael Cardenas Gasca                        |    201413747   | Lider de diseño | 172.24.99.235	 |   
+
 * Rafael Cardenas Gasca - código:201413747 (LIDER DE DISEÑO)
 * Ricardo Andrés Ángel Villadiego - código: 201423057 (LIDER DE SOPORTE)
 * Julio Andrés Poveda Gómez - código: 201424179 (LIDER DE CALIDAD)
