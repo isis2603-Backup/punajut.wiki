@@ -1,6 +1,8 @@
-### SEMANA 1 - 22-28 DE ENERO
 Para mayor facilidad nuestro cronograma de actividades se encuentra en una hoja de calculo de google drive.
 [Cronograma](https://docs.google.com/spreadsheets/d/1838dcR_UzfbuUn7tPM2HWNG1eWjlO2JnqvZMtB0dJ6U/pubhtml)
+
+### SEMANA 1 - 22-28 DE ENERO
+
 
 
 Actividades                | Duración | Viernes 22 | Sábado 23 | Domingo 24 | Lunes 25 | Martes 26 | Miércoles 27 | Jueves 28
