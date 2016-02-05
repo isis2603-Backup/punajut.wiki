@@ -32,7 +32,7 @@ Maria Isabel Arévalo  |201415326|Lider de planeación|172.24.99.233|mi.arevalo1
 ## Tareas:
 1. **Responsable:** lider de desarrollo y también los otros integrantes del grupo.
    **Tarea:** Corregir UML consolidado (falta una clase, es una clase por persona, revisar asociaciones).
-2. **Responsable:** María y Sofía.
+2. **Responsable:** Sofía.
    **Tarea:** Completar casos de uso.
 3. **Responsable:** todos.
    **Tarea:** Escribir el código en HTML y CSS de la parte de la página web que a cada uno se le asignó:
