@@ -40,9 +40,9 @@ Actor: |      Usuario       |
 Resumen:|       cambia ciertos aspectos de la informacion personal como lo es la foto de perfil     | 
 Precondición|     Debe tener una cuenta        | 
 Curso básico de eventos: |1. selecciona la opcion de editar perfil       | 
-                         |2. cambia la informacion y guarda, de lo contrario se deja en el estado incial      | 
+                         |2. cambia la informacion y guarda, de lo contrario se deja en el estado inicial      | 
 Postcondición: |    se cambia la informacion      | 
-Caminos de excepción: |   no se pudo cambiar la inormacion porque hubo un problema o no era valido    |
+Caminos de excepción: |   no se pudo cambiar la informacion porque hubo un problema o no era valido    |
 
 Adjuntar borrador de pantalla
 
@@ -95,14 +95,16 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
-Caminos de excepción: |                 |
+Nombre caso de uso: |    Calificar una actividad             | 
+Actor: |          Viajero       | 
+Resumen:|   El viajero puede calificar de 1 a 5 un evento              | 
+Precondición|   Evento existente            | 
+Curso básico de eventos: |1. El viajero busca el evento a calificar                 | 
+                         |2. El viajero escoger la calificación de 1 a 5              | 
+                         |3. Si habían calificaciones preexistentes, la actual se promedia con las demás           | 
+                         |4. Calificación del evento actualizada             | 
+Postcondición: |    Evento con nueva calificación             | 
+Caminos de excepción: |   Evento inexistente         |
 
 Adjuntar borrador de pantalla
 
@@ -110,14 +112,15 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |                 | 
-Actor: |                 | 
-Resumen:|                 | 
+Nombre caso de uso: |    Buscar actividad             | 
+Actor: |   Viajero              | 
+Resumen:|    El viajero busca una actividad de su interés             | 
 Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
-Caminos de excepción: |                 |
+Curso básico de eventos: |1. El viajero escoge a ciudad de interés                | 
+                         |2. El viajero escoge el tipo de evento                 | 
+                         |3. El viajero escoger la actividad preferida de las sugeridas por la pagina            | 
+Postcondición: |   El viajero puede ver una actividad realizada en una ciudad con sus respectivos detalles              | 
+Caminos de excepción: |  Actividad inexistentes según los requerimientos del viajero              |
 
 Adjuntar borrador de pantalla
 
