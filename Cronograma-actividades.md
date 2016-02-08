@@ -1,5 +1,5 @@
 Para mayor facilidad nuestro cronograma de actividades se encuentra en una hoja de calculo de google drive.
-[Cronograma](https://docs.google.com/spreadsheets/d/1838dcR_UzfbuUn7tPM2HWNG1eWjlO2JnqvZMtB0dJ6U/pub?gid=0&single=true&output=pdf)
+[Cronograma](https://docs.google.com/spreadsheets/d/1838dcR_UzfbuUn7tPM2HWNG1eWjlO2JnqvZMtB0dJ6U/pubhtml)
 
 ### SEMANA 1 - 22-28 DE ENERO
 
