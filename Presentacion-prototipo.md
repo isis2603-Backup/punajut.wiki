@@ -1,1 +1,2 @@
+En el siguiente link está la presentación del prototipo con los diferentes borradores de pantallas para las funcionalidades identificadas.
 [Presentacion prototipo](http://prezi.com/zxtmop34knsq/?utm_campaign=share&utm_medium=copy&rc=ex0share)
