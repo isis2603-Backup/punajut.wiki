@@ -1,0 +1,12 @@
+* Iniciar sesión
+
+Definición Caso de Uso |Autor: Juan Pablo González|  
+:---------------------:|:--------:|
+Nombre caso de uso: |   01 - LogIn              | 
+Actor: |        Usuario      | 
+Resumen:|     El usuario entra a sus cuenta de GoTravel       | 
+Precondición|       Debe tener una cuenta       | 
+Curso básico de eventos: |1. Escribe la informacion solicitada        | 
+                         |2. Se cambia la pestana para que se muestre el profile de la persona     | 
+Postcondición: |       no tiene       | 
+Caminos de excepción: |     puede que la cuenta no exista o que el usuario olvide la clave        |
