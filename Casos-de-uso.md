@@ -1,8 +1,8 @@
 Nuestro grupo identificó los siguientes casos de uso:
 
-* Iniciar sesión (JUAN PABLO):
+* Iniciar sesión
 
-Definición Caso de Uso |Autor: Juan Pablo González      |  
+Definición Caso de Uso |Autor: Juan Pablo González|  
 :---------------------:|:--------:|
 Nombre caso de uso: |   01 - LogIn              | 
 Actor: |        Usuario      | 
@@ -16,9 +16,9 @@ Caminos de excepción: |     puede que la cuenta no exista o que el usuario olvi
 
 
 
-* Editar perfil (JUAN PABLO):
+* Editar perfil
 
-Definición Caso de Uso |  Autor: Juan Pablo González     |  
+Definición Caso de Uso |Autor: Juan Pablo González|  
 :---------------------:|:--------:|
 Nombre caso de uso: |     02 - SignUp       | 
 Actor: |     Usuario      | 
@@ -31,9 +31,9 @@ Caminos de excepción: |      email invlido o que algun campo falte por llenar  
 
 Adjuntar borrador de pantalla
 
-* Crear un itinerario (JUAN PABLO):
+* Crear un itinerario
 
-Definición Caso de Uso |  Autor: Juan Pablo González   |  
+Definición Caso de Uso |Autor: Juan Pablo González|  
 :---------------------:|:--------:|
 Nombre caso de uso: |     03 - Editar Perfil        | 
 Actor: |      Usuario       | 
@@ -46,9 +46,9 @@ Caminos de excepción: |   no se pudo cambiar la informacion porque hubo un prob
 
 Adjuntar borrador de pantalla
 
-* Crear un itinerario (RICARDO):
+* Crear un itinerario
 
-Definición Caso de Uso |  Autor: Ricardo Angel    |  
+Definición Caso de Uso |Autor: Ricardo Angel|  
 :---------------------:|:--------:|
 Nombre caso de uso: |    04 - Editar Itinerario             | 
 Actor: |    Viajero             | 
@@ -61,9 +61,9 @@ Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
-* Editar un itinerario (RICARDO)
+* Editar un itinerario
 
-Definición Caso de Uso |      |  
+Definición Caso de Uso |Autor: Ricardo Angel|  
 :---------------------:|:--------:|
 Nombre caso de uso: |  05 - Crear nuevo itinerario    | 
 Actor: |    Viajero             | 
@@ -76,9 +76,9 @@ Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
-* Eliminar un itinerario (RICARDO)
+* Eliminar un itinerario
 
-Definición Caso de Uso |      |  
+Definición Caso de Uso |Autor: Ricardo Angel|  
 :---------------------:|:--------:|
 Nombre caso de uso: |      06 - Eliminar itinerario           | 
 Actor: |           viajero      | 
@@ -91,9 +91,9 @@ Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
-* Calificar una actividad (MARÍA)
+* Calificar una actividad
 
-Definición Caso de Uso |      |  
+Definición Caso de Uso |Autora: María Arévalo|  
 :---------------------:|:--------:|
 Nombre caso de uso: |    07 - Calificar una actividad             | 
 Actor: |          Viajero       | 
@@ -108,9 +108,9 @@ Caminos de excepción: |   Evento inexistente         |
 
 Adjuntar borrador de pantalla
 
-* Buscar actividad (MARÍA)
+* Buscar actividad
 
-Definición Caso de Uso |      |  
+Definición Caso de Uso |Autora: María Arévalo|  
 :---------------------:|:--------:|
 Nombre caso de uso: |    08 - Buscar actividad             | 
 Actor: |   Viajero              | 
@@ -124,9 +124,9 @@ Caminos de excepción: |  Actividad inexistentes según los requerimientos del v
 
 Adjuntar borrador de pantalla
 
-* Añadir recuerdo (SOFÍA)
+* Añadir recuerdo
 
-Definición Caso de Uso |      |  
+Definición Caso de Uso |Autora: Sofía Hernandez|  
 :---------------------:|:--------:|
 Nombre caso de uso: | 09 -                 | 
 Actor: |                 | 
@@ -139,9 +139,9 @@ Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
-* Ver otros itinerarios (SOFÍA)
+* Ver otros itinerarios
 
-Definición Caso de Uso |      |  
+Definición Caso de Uso |Autora: Sofía Hernandez|  
 :---------------------:|:--------:|
 Nombre caso de uso: |          10 -        | 
 Actor: |                 | 
@@ -154,9 +154,9 @@ Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
-* Ver timeline (RAFAEL)
+* Ver timeline
 
-Definición Caso de Uso |      |  
+Definición Caso de Uso |Autor: Rafael Cárdenas|  
 :---------------------:|:--------:|
 Nombre caso de uso: |       11 - ver timeline          | 
 Actor: |     usuario            | 
@@ -169,9 +169,9 @@ Caminos de excepción: |     1. si el usuario no ha creado un itinerario no pued
 
 Adjuntar borrador de pantalla
 
-* Ver itinerario como mapa (RAFAEL)
+* Ver itinerario como mapa
 
-Definición Caso de Uso |      |  
+Definición Caso de Uso |Autor: Rafael Cárdenas|  
 :---------------------:|:--------:|
 Nombre caso de uso: |    12 - Ver itinerario en mapa             | 
 Actor: |         Usuario        | 
@@ -186,9 +186,9 @@ Caminos de excepción: |         El usuario supera la cantidad de puntos que ofr
 
 Adjuntar borrador de pantalla
 
-* Comentar sobre una actividad (JULIO)
+* Comentar sobre una actividad
 
-Definición Caso de Uso |      |  
+Definición Caso de Uso |Autor: Julio Poveda|  
 :---------------------:|:--------:|
 Nombre caso de uso:|13 - Comentar sobre una actividad                 | 
 Actor: |Usuario                 | 
