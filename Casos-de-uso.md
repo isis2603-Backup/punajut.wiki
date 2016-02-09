@@ -1,6 +1,6 @@
 Nuestro grupo identificó los siguientes casos de uso:
 
-     * [Log in](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Log-in)
+       [Log in](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Log-in)
      * [Log in](Log in)
      * [Editar perfil](Editar perfil)
      * [Crear un itinerario](Crear un itinerario)
