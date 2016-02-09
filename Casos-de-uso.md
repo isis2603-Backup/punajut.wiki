@@ -2,9 +2,9 @@ Nuestro grupo identificó los siguientes casos de uso:
 
 * Iniciar sesión (JUAN PABLO):
 
-Definición Caso de Uso |      |  
+Definición Caso de Uso |Autor: Juan Pablo González      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |   LogIn              | 
+Nombre caso de uso: |   01 - LogIn              | 
 Actor: |        Usuario      | 
 Resumen:|     El usuario entra a sus cuenta de GoTravel       | 
 Precondición|       Debe tener una cuenta       | 
@@ -18,9 +18,9 @@ Caminos de excepción: |     puede que la cuenta no exista o que el usuario olvi
 
 * Editar perfil (JUAN PABLO):
 
-Definición Caso de Uso |       |  
+Definición Caso de Uso |  Autor: Juan Pablo González     |  
 :---------------------:|:--------:|
-Nombre caso de uso: |     SignUp       | 
+Nombre caso de uso: |     02 - SignUp       | 
 Actor: |     Usuario      | 
 Resumen:|      crea una cuenta      | 
 Precondición|       tener email       | 
@@ -33,9 +33,9 @@ Adjuntar borrador de pantalla
 
 * Crear un itinerario (JUAN PABLO):
 
-Definición Caso de Uso |      |  
+Definición Caso de Uso |  Autor: Juan Pablo González   |  
 :---------------------:|:--------:|
-Nombre caso de uso: |     Editar Perfil        | 
+Nombre caso de uso: |     03 - Editar Perfil        | 
 Actor: |      Usuario       | 
 Resumen:|       cambia ciertos aspectos de la informacion personal como lo es la foto de perfil     | 
 Precondición|     Debe tener una cuenta        | 
@@ -48,9 +48,9 @@ Adjuntar borrador de pantalla
 
 * Crear un itinerario (RICARDO):
 
-Definición Caso de Uso |    editar itinerario  |  
+Definición Caso de Uso |  Autor: Ricardo Angel    |  
 :---------------------:|:--------:|
-Nombre caso de uso: |    Editar Itinerario             | 
+Nombre caso de uso: |    04 - Editar Itinerario             | 
 Actor: |    Viajero             | 
 Resumen:|          El viajero puede editar un itinerario       | 
 Precondición|   EL itinerario ya existe              | 
@@ -65,7 +65,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |  Crear nuevo itinerario    | 
+Nombre caso de uso: |  05 - Crear nuevo itinerario    | 
 Actor: |    Viajero             | 
 Resumen:|           EL usuario crea un nuevo itinerario      | 
 Precondición|   El usuario existe   | 
@@ -80,7 +80,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |      Eliminar itinerario           | 
+Nombre caso de uso: |      06 - Eliminar itinerario           | 
 Actor: |           viajero      | 
 Resumen:|              El viajero puede eliminar un itinerario   | 
 Precondición|              El itinerario existe   | 
@@ -95,7 +95,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |    Calificar una actividad             | 
+Nombre caso de uso: |    07 - Calificar una actividad             | 
 Actor: |          Viajero       | 
 Resumen:|   El viajero puede calificar de 1 a 5 un evento              | 
 Precondición|   Evento existente            | 
@@ -112,7 +112,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |    Buscar actividad             | 
+Nombre caso de uso: |    08 - Buscar actividad             | 
 Actor: |   Viajero              | 
 Resumen:|    El viajero busca una actividad de su interés             | 
 Precondición|                 | 
@@ -128,7 +128,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |                 | 
+Nombre caso de uso: | 09 -                 | 
 Actor: |                 | 
 Resumen:|                 | 
 Precondición|                 | 
@@ -143,7 +143,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |                 | 
+Nombre caso de uso: |          10 -        | 
 Actor: |                 | 
 Resumen:|                 | 
 Precondición|                 | 
@@ -158,7 +158,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |       ver timeline          | 
+Nombre caso de uso: |       11 - ver timeline          | 
 Actor: |     usuario            | 
 Resumen:|     El usuario selecciona un itinerario y puede ver este itinerario como una linea de tiempo.            | 
 Precondición|    El usuario debe haber creado un itinerario.             | 
@@ -173,7 +173,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |    Ver itinerario en mapa             | 
+Nombre caso de uso: |    12 - Ver itinerario en mapa             | 
 Actor: |         Usuario        | 
 Resumen:|       El usuario puede observar todos los eventos y actividades que se encuentran en su itinerario en una mapa de google.           | 
 Precondición|    El usuario debe haber creado un itinerario y haber registrado 1 o mas actividades | 
@@ -190,7 +190,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |      |  
 :---------------------:|:--------:|
-Nombre caso de uso: |Comentar sobre una actividad                 | 
+Nombre caso de uso:|13 - Comentar sobre una actividad                 | 
 Actor: |Usuario                 | 
 Resumen:|El usuario selecciona una actividad de un itinerario, y luego escribe su comentario en el campo de texto localizado abajo de la descripción de la actividad. Para finalizar, el usuario oprime el botón enviar.                 | 
 Precondición|El usuario debe haber registrado la actividad que quiere comentar en uno de sus itinerarios.               | 
