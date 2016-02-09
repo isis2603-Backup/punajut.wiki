@@ -8,4 +8,5 @@
      * [Editar perfil](Editar perfil)
      * [Crear un itinerario](Crear un itinerario)
      * [Editar un itinerario](Editar un itinerario)
+     *[Eliminar un itinerario](Eliminar un itinerario)
   * [Presentacion prototipo](Presentacion prototipo)
