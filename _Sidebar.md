@@ -14,4 +14,5 @@
      * [Añadir recuerdo](Añadir recuerdo)
      * [Ver otros itinerarios](Ver otros itinerarios)
      * [Ver timeline](Ver timeline)
+     * [Ver itinerario como mapa](Ver itinerario como mapa)
   * [Presentacion prototipo](Presentacion prototipo)
