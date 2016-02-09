@@ -202,4 +202,18 @@ Postcondición: |El sistema refresca el foro de comentarios con lo que escribió
 Caminos de excepción: |1. Si el usuario no escribe caracteres válidos en el campo de texto (no se aceptan símbolos especiales y números), se desplegará un mensaje en la pantalla informándole que debe escribir caracteres válidos.|
  |2. Si el usuario escribe más de 100 palabras, se desplegará un mensaje en la pantalla informándole que se extendió del límite de palabras permitidas.                 | 
 
+* Ver recuerdos
+
+Definición Caso de Uso |Autor: Sofía Hernández|  
+:---------------------:|:--------:|
+Nombre caso de uso: |   14 - Ver recuerdos              | 
+Actor: |        Usuario      | 
+Resumen:|     El usuario crea un nuevo recuerdo, es decir, un album al que puede agregar fotos y/o videos de sus viajes.     | 
+Precondición|       Debe haber creado al menos un itinerario       | 
+Curso básico de eventos: |1. Escribe la informacion solicitada        | 
+                         |2. Se cambia la pestana para que se muestre el profile de la persona     | 
+Postcondición: |       no tiene       | 
+Caminos de excepción: |     puede que la cuenta no exista o que el usuario olvide la clave        |
+
+
 [Diagrama caso de uso - comentar sobre una actividad](https://api.genmymodel.com/projects/_Fnp14MRFEeW5d911SSL6xw/diagrams/_Fnqc8sRFEeW5d911SSL6xw/jpeg)
