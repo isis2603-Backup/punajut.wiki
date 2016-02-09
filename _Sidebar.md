@@ -16,4 +16,5 @@
      * [Ver timeline](Ver timeline)
      * [Comentar sobre una actividad](Comentar sobre una actividad)
      * [Ver itinerario como mapa](Ver itinerario como mapa)
+     * [Ver recuerdos](Ver recuerdos)
   * [Presentacion prototipo](Presentacion prototipo)
