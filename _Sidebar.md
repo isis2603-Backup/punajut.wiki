@@ -12,4 +12,5 @@
      * [Calificar una actividad](Calificar una actividad)
      * [Buscar actividad](Buscar actividad)
      * [Añadir recuerdo](Añadir recuerdo)
+     * [Ver otros itinerarios](Ver otros itinerarios)
   * [Presentacion prototipo](Presentacion prototipo)
