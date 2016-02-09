@@ -11,4 +11,5 @@
      * [Eliminar un itinerario](Eliminar un itinerario)
      * [Calificar una actividad](Calificar una actividad)
      * [Buscar actividad](Buscar actividad)
+     * [Añadir recuerdo](Añadir recuerdo)
   * [Presentacion prototipo](Presentacion prototipo)
