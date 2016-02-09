@@ -13,4 +13,5 @@
      * [Buscar actividad](Buscar actividad)
      * [Añadir recuerdo](Añadir recuerdo)
      * [Ver otros itinerarios](Ver otros itinerarios)
+     * [Ver timeline](Ver timeline)
   * [Presentacion prototipo](Presentacion prototipo)
