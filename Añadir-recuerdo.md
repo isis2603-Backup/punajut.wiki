@@ -2,13 +2,13 @@
 
 Definición Caso de Uso |Autora: Sofía Hernandez|  
 :---------------------:|:--------:|
-Nombre caso de uso: | 09 -                 | 
-Actor: |                 | 
-Resumen:|                 | 
-Precondición|                 | 
-Curso básico de eventos: |1. ...                 | 
-                         |2. ...                 | 
-Postcondición: |                 | 
-Caminos de excepción: |                 |
+Nombre caso de uso: | 09 -   Añadir recuerdo              | 
+Actor: |        Usuario         | 
+Resumen:|         Añade un nuevo recuerdo a los ya existentes.        | 
+Precondición|      Debe haber al menos un itinerario.           | 
+Curso básico de eventos: |1. Selecciona la pestaña de añadir recuerdo                 | 
+                         |2. Escribe el nombre del recuerdo y se asocia a un itinerario                 | 
+                         |3. Se le agrega al menos una foto o video|
+Postcondición: |      Se crea un nuevo recuerdo        | 
+Caminos de excepción: |       Ninguna          |
 
-Adjuntar borrador de pantalla
