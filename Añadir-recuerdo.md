@@ -1,6 +1,6 @@
 * Añadir recuerdo
 
-Definición Caso de Uso |Autora: Sofía Hernandez|  
+Definición Caso de Uso |Autora: Sofía Hernández|  
 :---------------------:|:--------:|
 Nombre caso de uso: | 09 -   Añadir recuerdo              | 
 Actor: |        Usuario         | 
@@ -10,5 +10,5 @@ Curso básico de eventos: |1. Selecciona la pestaña de añadir recuerdo        
                          |2. Escribe el nombre del recuerdo y se asocia a un itinerario                 | 
                          |3. Se le agrega al menos una foto o video|
 Postcondición: |      Se crea un nuevo recuerdo        | 
-Caminos de excepción: |       Ninguna          |
+Caminos de excepción: |      El tipo de archivo que intenta subir no es correcto.         |
 
