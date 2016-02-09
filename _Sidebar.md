@@ -6,4 +6,5 @@
   * [Casos de uso](Casos de uso)
      * [Log in](Log in)
      * [Editar perfil](Editar perfil)
+     * [Crear un itinerario](Crear un itinerario)
   * [Presentacion prototipo](Presentacion prototipo)
