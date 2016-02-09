@@ -5,5 +5,4 @@
   * [UML Consolidado](UML Consolidado)
   * [Casos de uso](Casos de uso)
      * [Log in](Log in)
-
   * [Presentacion prototipo](Presentacion prototipo)
