@@ -2,7 +2,7 @@
 
 Definición Caso de Uso |Autor: Rafael Cárdenas|  
 :---------------------:|:--------:|
-Nombre caso de uso: |    12 - Ver itinerario en mapa             | 
+Nombre caso de uso: |    13 - Ver itinerario en mapa             | 
 Actor: |         Usuario        | 
 Resumen:|       El usuario puede observar todos los eventos y actividades que se encuentran en su itinerario en una mapa de google.           | 
 Precondición|    El usuario debe haber creado un itinerario y haber registrado 1 o mas actividades | 
