@@ -139,7 +139,7 @@ Curso básico de eventos: |1. El viajero escoge a ciudad de interés            
 Postcondición: |   El viajero puede ver una actividad realizada en una ciudad con sus respectivos detalles              | 
 Caminos de excepción: |  Actividad inexistentes según los requerimientos del viajero              |
 
-[Borrador pantalla](http://fotos.subefotos.com/ee8e5cb50f027c47050a93aa724dbb32o.jpg)
+[Borrador pantalla](http://fotos.subefotos.com/ee8e5cb50f027c47050a93aa724dbb32o.jpg)   
 [Borrador pantalla](http://fotos.subefotos.com/d2e90d43dc497a51ce5b5378e40f1f30o.jpg)
 
 * Añadir recuerdo
