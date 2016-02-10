@@ -13,7 +13,7 @@ Curso básico de eventos: |1. Escribe la informacion solicitada        |
 Postcondición: |       no tiene       | 
 Caminos de excepción: |     puede que la cuenta no exista o que el usuario olvide la clave        |
 
-
+![](http://imageshack.com/a/img924/108/iNCAG5.jpg)
 
 
 * Registrarse 
@@ -29,7 +29,7 @@ Curso básico de eventos: |1. llenar los datos solicitados        |
 Postcondición: |      iniciar sesion        | 
 Caminos de excepción: |      email invlido o que algun campo falte por llenar       |
 
-Adjuntar borrador de pantalla
+![](http://imageshack.com/a/img924/2356/KxFXQF.jpg)
 
 * Editar Perfil
 
@@ -59,7 +59,7 @@ Curso básico de eventos: |1. El viajero presiona el botón de editar itinerario
 Postcondición: |        El itinerario y su respectiva timeLine han sido actualizado con los nuevos eventos agregados | 
 Caminos de excepción: |                 |
 
-Adjuntar borrador de pantalla
+![](http://imageshack.com/a/img922/9413/MnWiy5.jpg)
 
 * Eliminar evento del Itinerario
 
@@ -74,7 +74,7 @@ Curso básico de eventos: |1. El viajero presiona el botón de editar itinerario
 Postcondición: |        El itinerario y su respectiva timeLine han sido actualizado  | 
 Caminos de excepción: |                 |
 
-Adjuntar borrador de pantalla
+![](http://imageshack.com/a/img923/8690/RNpgx7.jpg)
 
 * Crear nuevo itinerario
 
@@ -89,7 +89,7 @@ Curso básico de eventos: |1. El usuario presiona el botón de crear itinerario 
 Postcondición: |    El usuario tiene un itinerario más añadido y la respectiva timeline del itinerario            | 
 Caminos de excepción: |                 |
 
-Adjuntar borrador de pantalla
+![](http://imageshack.com/a/img924/9605/y4FOVq.jpg)
 
 * Eliminar un itinerario
 
@@ -104,7 +104,7 @@ Curso básico de eventos: |1. EL viajero presiona el botón de eliminar itinerar
 Postcondición: |           el itinerario ha sido eliminado junto a su respectiva timeLine      | 
 Caminos de excepción: |                 |
 
-Adjuntar borrador de pantalla
+![](http://imageshack.com/a/img922/2923/jeanJ4.jpg)
 
 * Calificar una actividad
 
@@ -137,7 +137,7 @@ Curso básico de eventos: |1. El viajero escoge a ciudad de interés            
 Postcondición: |   El viajero puede ver una actividad realizada en una ciudad con sus respectivos detalles              | 
 Caminos de excepción: |  Actividad inexistentes según los requerimientos del viajero              |
 
-Adjuntar borrador de pantalla
+![](http://imageshack.com/a/img922/6753/z2MIu6.jpg)
 
 * Añadir recuerdo
 
@@ -152,7 +152,7 @@ Curso básico de eventos: |1. ...                 |
 Postcondición: |                 | 
 Caminos de excepción: |                 |
 
-Adjuntar borrador de pantalla
+![](http://imageshack.com/a/img921/6655/JkqYyW.jpg)
 
 * Ver otros itinerarios
 
@@ -167,7 +167,7 @@ Curso básico de eventos: |1. ...                 |
 Postcondición: |                 | 
 Caminos de excepción: |                 |
 
-Adjuntar borrador de pantalla
+![](http://imageshack.com/a/img922/9028/cs4NS7.jpg)
 
 * Ver timeline
 
@@ -199,7 +199,7 @@ Curso básico de eventos: |1.el usuario selecciona un itinerario                
 Postcondición: |       El sistema   actualiza el mapa cada vez que se agregue una actividad al itinerario        | 
 Caminos de excepción: |         El usuario supera la cantidad de puntos que ofrece el Api de google Maps        |
 
-Adjuntar borrador de pantalla
+![](http://imageshack.com/a/img922/9413/MnWiy5.jpg)
 
 * Comentar sobre una actividad
 
@@ -230,5 +230,6 @@ Curso básico de eventos: |1. Escribe la informacion solicitada        |
 Postcondición: |       no tiene       | 
 Caminos de excepción: |     puede que la cuenta no exista o que el usuario olvide la clave        |
 
+![](http://imageshack.com/a/img924/4834/hVA3Db.jpg)
 
 [Diagrama caso de uso - comentar sobre una actividad](https://api.genmymodel.com/projects/_Fnp14MRFEeW5d911SSL6xw/diagrams/_Fnqc8sRFEeW5d911SSL6xw/jpeg)
