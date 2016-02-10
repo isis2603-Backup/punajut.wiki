@@ -1,4 +1,4 @@
-Nuestro grupo identificó los siguientes casos de uso:
+**Casos de usos:**
 
 * [Login](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Login)
 * [Editar perfil](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Editar perfil)
