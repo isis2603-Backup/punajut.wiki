@@ -16,7 +16,7 @@ Caminos de excepción: |     puede que la cuenta no exista o que el usuario olvi
 
 
 
-* Editar perfil
+* Registrarse 
 
 Definición Caso de Uso |Autor: Juan Pablo González|  
 :---------------------:|:--------:|
@@ -31,7 +31,7 @@ Caminos de excepción: |      email invlido o que algun campo falte por llenar  
 
 Adjuntar borrador de pantalla
 
-* Crear un itinerario
+* Editar Perfil
 
 Definición Caso de Uso |Autor: Juan Pablo González|  
 :---------------------:|:--------:|
@@ -46,47 +46,62 @@ Caminos de excepción: |   no se pudo cambiar la informacion porque hubo un prob
 
 Adjuntar borrador de pantalla
 
-* Crear un itinerario
+* Añadir evento al Itinerario
 
-Definición Caso de Uso |Autor: Ricardo Angel|  
+Definición Caso de Uso |Autor: Rafael Cardenas|  
 :---------------------:|:--------:|
-Nombre caso de uso: |    04 - Editar Itinerario             | 
+Nombre caso de uso: |    04 - Añadir evento al Itinerario             | 
 Actor: |    Viajero             | 
-Resumen:|          El viajero puede editar un itinerario       | 
+Resumen:|          El viajero puede añadir el evento disponible que desee a su itinerario      | 
 Precondición|   EL itinerario ya existe              | 
 Curso básico de eventos: |1. El viajero presiona el botón de editar itinerario                 | 
-                         |2. El viajero puede añadir elementos adicionales al itinerario o eliminar elementos o cambiarlos                 | 
-Postcondición: |        El itinerario ha sido editado         | 
+                         |2. El viajero añade eventos al  itinerario   | 
+Postcondición: |        El itinerario y su respectiva timeLine han sido actualizado con los nuevos eventos agregados | 
 Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
-* Editar un itinerario
+* Eliminar evento del Itinerario
 
-Definición Caso de Uso |Autor: Ricardo Angel|  
+Definición Caso de Uso |Autor: Rafael Cardenas|  
 :---------------------:|:--------:|
-Nombre caso de uso: |  05 - Crear nuevo itinerario    | 
+Nombre caso de uso: |    05 - Eliminar evento del Itinerario             | 
+Actor: |    Viajero             | 
+Resumen:|          El viajero puede eliminar los  evento que se encuentran en su itinerario      | 
+Precondición|   EL itinerario ya existe y tiene eventos registrados              | 
+Curso básico de eventos: |1. El viajero presiona el botón de editar itinerario                 | 
+                         |2. El viajero elimina eventos del itinerario   | 
+Postcondición: |        El itinerario y su respectiva timeLine han sido actualizado  | 
+Caminos de excepción: |                 |
+
+Adjuntar borrador de pantalla
+
+* Crear nuevo itinerario
+
+Definición Caso de Uso |Autor: Rafael Cardenas|  
+:---------------------:|:--------:|
+Nombre caso de uso: |  06 - Crear nuevo itinerario    | 
 Actor: |    Viajero             | 
 Resumen:|           EL usuario crea un nuevo itinerario      | 
 Precondición|   El usuario existe   | 
 Curso básico de eventos: |1. El usuario presiona el botón de crear itinerario                | 
                          |2. EL usuario agrega eventos en una linea de tiempo             | 
-Postcondición: |    El usuario tiene un itinerario más añadido            | 
+Postcondición: |    El usuario tiene un itinerario más añadido y la respectiva timeline del itinerario            | 
 Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
 
 * Eliminar un itinerario
 
-Definición Caso de Uso |Autor: Ricardo Angel|  
+Definición Caso de Uso |Autor: Rafael Cardenas|  
 :---------------------:|:--------:|
-Nombre caso de uso: |      06 - Eliminar itinerario           | 
+Nombre caso de uso: |      07 - Eliminar itinerario           | 
 Actor: |           viajero      | 
 Resumen:|              El viajero puede eliminar un itinerario   | 
 Precondición|              El itinerario existe   | 
 Curso básico de eventos: |1. EL viajero presiona el botón de eliminar itinerario                 | 
                          |2. ...                 | 
-Postcondición: |           el itinerario ha sido eliminado       | 
+Postcondición: |           el itinerario ha sido eliminado junto a su respectiva timeLine      | 
 Caminos de excepción: |                 |
 
 Adjuntar borrador de pantalla
@@ -95,7 +110,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |Autora: María Arévalo|  
 :---------------------:|:--------:|
-Nombre caso de uso: |    07 - Calificar una actividad             | 
+Nombre caso de uso: |    08 - Calificar una actividad             | 
 Actor: |          Viajero       | 
 Resumen:|   El viajero puede calificar de 1 a 5 un evento              | 
 Precondición|   Evento existente            | 
@@ -112,7 +127,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |Autora: María Arévalo|  
 :---------------------:|:--------:|
-Nombre caso de uso: |    08 - Buscar actividad             | 
+Nombre caso de uso: |    09 - Buscar actividad             | 
 Actor: |   Viajero              | 
 Resumen:|    El viajero busca una actividad de su interés             | 
 Precondición|                 | 
@@ -128,7 +143,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |Autora: Sofía Hernandez|  
 :---------------------:|:--------:|
-Nombre caso de uso: | 09 -                 | 
+Nombre caso de uso: | 10 -                 | 
 Actor: |                 | 
 Resumen:|                 | 
 Precondición|                 | 
@@ -143,7 +158,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |Autora: Sofía Hernandez|  
 :---------------------:|:--------:|
-Nombre caso de uso: |          10 -        | 
+Nombre caso de uso: |          11 -        | 
 Actor: |                 | 
 Resumen:|                 | 
 Precondición|                 | 
@@ -158,7 +173,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |Autor: Rafael Cárdenas|  
 :---------------------:|:--------:|
-Nombre caso de uso: |       11 - ver timeline          | 
+Nombre caso de uso: |       12 - ver timeline          | 
 Actor: |     usuario            | 
 Resumen:|     El usuario selecciona un itinerario y puede ver este itinerario como una linea de tiempo.            | 
 Precondición|    El usuario debe haber creado un itinerario.             | 
@@ -173,7 +188,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |Autor: Rafael Cárdenas|  
 :---------------------:|:--------:|
-Nombre caso de uso: |    12 - Ver itinerario en mapa             | 
+Nombre caso de uso: |    13 - Ver itinerario en mapa             | 
 Actor: |         Usuario        | 
 Resumen:|       El usuario puede observar todos los eventos y actividades que se encuentran en su itinerario en una mapa de google.           | 
 Precondición|    El usuario debe haber creado un itinerario y haber registrado 1 o mas actividades | 
@@ -190,7 +205,7 @@ Adjuntar borrador de pantalla
 
 Definición Caso de Uso |Autor: Julio Poveda|  
 :---------------------:|:--------:|
-Nombre caso de uso:|13 - Comentar sobre una actividad                 | 
+Nombre caso de uso:|14 - Comentar sobre una actividad                 | 
 Actor: |Usuario                 | 
 Resumen:|El usuario selecciona una actividad de un itinerario, y luego escribe su comentario en el campo de texto localizado abajo de la descripción de la actividad. Para finalizar, el usuario oprime el botón enviar.                 | 
 Precondición|El usuario debe haber registrado la actividad que quiere comentar en uno de sus itinerarios.               | 
@@ -206,7 +221,7 @@ Caminos de excepción: |1. Si el usuario no escribe caracteres válidos en el ca
 
 Definición Caso de Uso |Autor: Sofía Hernández|  
 :---------------------:|:--------:|
-Nombre caso de uso: |   14 - Ver recuerdos              | 
+Nombre caso de uso: |   15 - Ver recuerdos              | 
 Actor: |        Usuario      | 
 Resumen:|     El usuario crea un nuevo recuerdo, es decir, un album al que puede agregar fotos y/o videos de sus viajes.     | 
 Precondición|       Debe haber creado al menos un itinerario       | 
