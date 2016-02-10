@@ -2,7 +2,7 @@
 
 Definición Caso de Uso |Autor: Julio Poveda|  
 :---------------------:|:--------:|
-Nombre caso de uso:|13 - Comentar sobre una actividad                 | 
+Nombre caso de uso:|12 - Comentar sobre una actividad                 | 
 Actor: |Usuario                 | 
 Resumen:|El usuario selecciona una actividad de un itinerario, y luego escribe su comentario en el campo de texto localizado abajo de la descripción de la actividad. Para finalizar, el usuario oprime el botón enviar.                 | 
 Precondición|El usuario debe haber registrado la actividad que quiere comentar en uno de sus itinerarios.               | 
