@@ -1,5 +1,7 @@
 Nuestro grupo identificó los siguientes casos de uso:
 
+[Login](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Log%20in)
+
 * Iniciar sesión
 
 Definición Caso de Uso |Autor: Juan Pablo González|  
