@@ -15,7 +15,7 @@ Curso básico de eventos: |1. Escribe la informacion solicitada        |
 Postcondición: |       no tiene       | 
 Caminos de excepción: |     puede que la cuenta no exista o que el usuario olvide la clave        |
 
-![](http://imageshack.com/a/img924/108/iNCAG5.jpg)
+[Borrador pantalla](http://fotos.subefotos.com/e24d088836ec4b76ada7601153344c1do.jpg)
 
 
 * Registrarse 
@@ -31,7 +31,7 @@ Curso básico de eventos: |1. llenar los datos solicitados        |
 Postcondición: |      iniciar sesion        | 
 Caminos de excepción: |      email invlido o que algun campo falte por llenar       |
 
-![](http://imageshack.com/a/img924/2356/KxFXQF.jpg)
+[Borrador Pantalla](http://fotos.subefotos.com/1f46b3843282486af98b062b52ab8b86o.jpg)
 
 * Editar Perfil
 
@@ -46,7 +46,7 @@ Curso básico de eventos: |1. selecciona la opcion de editar perfil       |
 Postcondición: |    se cambia la informacion      | 
 Caminos de excepción: |   no se pudo cambiar la informacion porque hubo un problema o no era valido    |
 
-Adjuntar borrador de pantalla
+ borrador de pantalla
 
 * Añadir evento al Itinerario
 
@@ -61,7 +61,7 @@ Curso básico de eventos: |1. El viajero presiona el botón de editar itinerario
 Postcondición: |        El itinerario y su respectiva timeLine han sido actualizado con los nuevos eventos agregados | 
 Caminos de excepción: |                 |
 
-![](http://imageshack.com/a/img922/9413/MnWiy5.jpg)
+[Borrador pantalla](http://fotos.subefotos.com/bca621274887ef1bcd72fb8e4c697e81o.jpg)
 
 * Eliminar evento del Itinerario
 
@@ -76,7 +76,7 @@ Curso básico de eventos: |1. El viajero presiona el botón de editar itinerario
 Postcondición: |        El itinerario y su respectiva timeLine han sido actualizado  | 
 Caminos de excepción: |                 |
 
-![](http://imageshack.com/a/img923/8690/RNpgx7.jpg)
+[Borrador pantalla](http://fotos.subefotos.com/bca621274887ef1bcd72fb8e4c697e81o.jpg)
 
 * Crear nuevo itinerario
 
@@ -91,7 +91,7 @@ Curso básico de eventos: |1. El usuario presiona el botón de crear itinerario 
 Postcondición: |    El usuario tiene un itinerario más añadido y la respectiva timeline del itinerario            | 
 Caminos de excepción: |                 |
 
-![](http://imageshack.com/a/img924/9605/y4FOVq.jpg)
+[Borrador pantalla](http://fotos.subefotos.com/78c703e2143329e3ba99d2600f8a1817o.jpg)
 
 * Eliminar un itinerario
 
@@ -106,7 +106,7 @@ Curso básico de eventos: |1. EL viajero presiona el botón de eliminar itinerar
 Postcondición: |           el itinerario ha sido eliminado junto a su respectiva timeLine      | 
 Caminos de excepción: |                 |
 
-![](http://imageshack.com/a/img922/2923/jeanJ4.jpg)
+[Borrador  pantalla](http://fotos.subefotos.com/537b8b679f729a5b15d2d31b3e49737bo.jpg)
 
 * Calificar una actividad
 
@@ -123,7 +123,7 @@ Curso básico de eventos: |1. El viajero busca el evento a calificar            
 Postcondición: |    Evento con nueva calificación             | 
 Caminos de excepción: |   Evento inexistente         |
 
-Adjuntar borrador de pantalla
+borrador de pantalla
 
 * Buscar actividad
 
@@ -139,7 +139,8 @@ Curso básico de eventos: |1. El viajero escoge a ciudad de interés            
 Postcondición: |   El viajero puede ver una actividad realizada en una ciudad con sus respectivos detalles              | 
 Caminos de excepción: |  Actividad inexistentes según los requerimientos del viajero              |
 
-![](http://imageshack.com/a/img922/6753/z2MIu6.jpg)
+[Borrador pantalla](http://fotos.subefotos.com/ee8e5cb50f027c47050a93aa724dbb32o.jpg)
+[Borrador pantalla](http://fotos.subefotos.com/d2e90d43dc497a51ce5b5378e40f1f30o.jpg)
 
 * Añadir recuerdo
 
@@ -154,7 +155,7 @@ Curso básico de eventos: |1. ...                 |
 Postcondición: |                 | 
 Caminos de excepción: |                 |
 
-![](http://imageshack.com/a/img921/6655/JkqYyW.jpg)
+[Borrador pantalla](http://fotos.subefotos.com/079b3c19423c23d88202364d32d6b22bo.jpg)
 
 * Ver otros itinerarios
 
@@ -169,7 +170,7 @@ Curso básico de eventos: |1. ...                 |
 Postcondición: |                 | 
 Caminos de excepción: |                 |
 
-![](http://imageshack.com/a/img922/9028/cs4NS7.jpg)
+[Borrador pantalla](http://fotos.subefotos.com/312ff1bcdebc82c198e2db1171e49f02o.jpg)
 
 * Ver timeline
 
@@ -184,7 +185,7 @@ Curso básico de eventos: |1. El usuario selecciona un itinerario               
 Postcondición: |      El sistema actualiza el timeLine cada vez que se hacen cambios en el itinerario al que pertenece el timeLine.           | 
 Caminos de excepción: |     1. si el usuario no ha creado un itinerario no puede observar ningún timeLine             |
 
-Adjuntar borrador de pantalla
+borrador de pantalla
 
 * Ver itinerario como mapa
 
@@ -201,7 +202,7 @@ Curso básico de eventos: |1.el usuario selecciona un itinerario                
 Postcondición: |       El sistema   actualiza el mapa cada vez que se agregue una actividad al itinerario        | 
 Caminos de excepción: |         El usuario supera la cantidad de puntos que ofrece el Api de google Maps        |
 
-![](http://imageshack.com/a/img922/9413/MnWiy5.jpg)
+[Borrador pantalla](http://fotos.subefotos.com/bca621274887ef1bcd72fb8e4c697e81o.jpg)
 
 * Comentar sobre una actividad
 
@@ -219,6 +220,8 @@ Postcondición: |El sistema refresca el foro de comentarios con lo que escribió
 Caminos de excepción: |1. Si el usuario no escribe caracteres válidos en el campo de texto (no se aceptan símbolos especiales y números), se desplegará un mensaje en la pantalla informándole que debe escribir caracteres válidos.|
  |2. Si el usuario escribe más de 100 palabras, se desplegará un mensaje en la pantalla informándole que se extendió del límite de palabras permitidas.                 | 
 
+Borrador pantalla
+
 * Ver recuerdos
 
 Definición Caso de Uso |Autor: Sofía Hernández|  
@@ -232,6 +235,6 @@ Curso básico de eventos: |1. Escribe la informacion solicitada        |
 Postcondición: |       no tiene       | 
 Caminos de excepción: |     puede que la cuenta no exista o que el usuario olvide la clave        |
 
-![](http://imageshack.com/a/img924/4834/hVA3Db.jpg)
+[Borrador pantalla](http://fotos.subefotos.com/0bb42f5fd33ef666ac63b3f1809f0283o.jpg)
 
 [Diagrama caso de uso - comentar sobre una actividad](https://api.genmymodel.com/projects/_Fnp14MRFEeW5d911SSL6xw/diagrams/_Fnqc8sRFEeW5d911SSL6xw/jpeg)
