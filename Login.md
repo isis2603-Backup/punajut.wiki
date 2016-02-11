@@ -10,3 +10,5 @@ Curso básico de eventos: |1. Escribe la informacion solicitada        |
                          |2. Se cambia la pestana para que se muestre el profile de la persona     | 
 Postcondición: |       no tiene       | 
 Caminos de excepción: |     puede que la cuenta no exista o que el usuario olvide la clave        |
+
+Imagen
