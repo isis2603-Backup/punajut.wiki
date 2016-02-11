@@ -2,7 +2,7 @@
 * General
   * [Cronograma de actividades](Cronograma actividades) 
 * Ciclo 1
-  * [UML Consolidado](UML Consolidado)
+  * [UML consolidado](UML consolidado)
   * [Casos de uso](Casos de uso)
      * [Sign up](Editar perfil)
      * [Sign in](Login)
