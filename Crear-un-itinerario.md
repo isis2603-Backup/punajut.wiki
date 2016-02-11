@@ -11,4 +11,4 @@ Curso básico de eventos: |1. El viajero presiona el botón de editar itinerario
 Postcondición: |        El itinerario ha sido editado         | 
 Caminos de excepción: |                 |
 
-Adjuntar borrador de pantalla
+Imagen
