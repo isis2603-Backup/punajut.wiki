@@ -11,4 +11,4 @@ Curso básico de eventos: |1. llenar los datos solicitados        |
 Postcondición: |      iniciar sesion        | 
 Caminos de excepción: |      email invlido o que algun campo falte por llenar       |
 
-Adjuntar borrador de pantalla
+Imagen
