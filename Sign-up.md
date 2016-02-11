@@ -1,4 +1,4 @@
-* Editar perfil
+* Sign up
 
 Definición Caso de Uso |Autor: Juan Pablo González|  
 :---------------------:|:--------:|
