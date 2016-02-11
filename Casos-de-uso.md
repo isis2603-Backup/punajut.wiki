@@ -3,7 +3,6 @@
 * [01 - Sign up](Sign up)
 * [02 - Sign in](Sign in)
 * [03 - Crear itinerario](Crear itinerario)
-* [03 - Editar itinerario](Editar itinerario)
 * [04 - Agregar ciudad a itinerario]()
 * [04 - Editar un itinerario](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Editar un itinerario)
 * [05 - Eliminar itinerario](Eliminar itinerario)
