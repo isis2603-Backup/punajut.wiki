@@ -11,4 +11,4 @@ Curso básico de eventos: |1. Escribe la informacion solicitada        |
 Postcondición: |       no tiene       | 
 Caminos de excepción: |     puede que la cuenta no exista o que el usuario olvide la clave        |
 
-Imagen
+[Borrador pantalla](http://fotos.subefotos.com/e24d088836ec4b76ada7601153344c1do.jpg)
