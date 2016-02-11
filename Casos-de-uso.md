@@ -13,4 +13,6 @@
 * [Modificar recuerdo](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Modificar recuerdo)
 * [Ver timeline](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Ver timeline)
 * [Ver itinerario como mapa](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Ver itinerario como mapa)
-* [Comentar sobre una actividad](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Comentar sobre una actividad)
+* [Escoger continente]()
+* [Escoger ciudad]()
+
