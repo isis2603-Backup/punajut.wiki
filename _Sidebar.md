@@ -7,7 +7,6 @@
      * [Sign up](Sign up)
      * [Sign in](Sign in)
      * [Crear itinerario](Crear itinerario)
-     * [Editar itinerario](Editar itinerario)
      * [Escoger continente](Escoger continente)
      * [Escoger ciudad](Escoger ciudad)
      * [Eliminar itinerario](Eliminar itinerario)
