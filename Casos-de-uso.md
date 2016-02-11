@@ -1,4 +1,3 @@
-**Casos de usos:**
 
 * [01 - Sign up](Sign up)
 * [02 - Sign in](Sign in)
