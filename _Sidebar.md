@@ -7,7 +7,7 @@
      * [Sign up](Editar perfil)
      * [Sign in](Login)
      * [Crear itinerario](Crear itinerario)
-     * [Editar itinerario](Crear un itinerario)
+     * [Editar itinerario](Editar itinerario)
      * [Escoger continente](Escoger continente)
      * [Escoger ciudad](Escoger ciudad)
      * [Editar un itinerario](Editar un itinerario)
