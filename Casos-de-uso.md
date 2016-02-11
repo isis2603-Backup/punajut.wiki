@@ -6,7 +6,7 @@
 * [03 - Editar itinerario](Editar itinerario)
 * [04 - Agregar ciudad a itinerario]()
 * [04 - Editar un itinerario](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Editar un itinerario)
-* [05 - Eliminar un itinerario](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Eliminar un itinerario)
+* [05 - Eliminar itinerario](Eliminar itinerario)
 * [06 - Ver otros itinerarios](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Ver otros itinerarios)
 * [07 - Buscar actividad](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Buscar actividad)
 * [08 - Calificar una actividad](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Calificar una actividad)
