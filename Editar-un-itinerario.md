@@ -11,4 +11,4 @@ Curso básico de eventos: |1. El usuario presiona el botón de crear itinerario 
 Postcondición: |    El usuario tiene un itinerario más añadido            | 
 Caminos de excepción: |                 |
 
-Adjuntar borrador de pantalla
+Imagen
