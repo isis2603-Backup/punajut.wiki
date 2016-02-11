@@ -1,9 +1,9 @@
 **Casos de usos:**
 
-* [01 - Sign up](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Editar perfil)
-* [02 - Sign in](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Login)
+* [01 - Sign up](Sign up)
+* [02 - Sign in](Sign in)
 * [03 - Crear itinerario](Crear itinerario)
-* [03 - Editar itinerario](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Crear un itinerario)
+* [03 - Editar itinerario](Editar itinerario)
 * [04 - Escoger continente]()
 * [05 - Escoger ciudad]()
 * [04 - Editar un itinerario](https://github.com/Uniandes-isis2603-201520/punajut/wiki/Editar un itinerario)
