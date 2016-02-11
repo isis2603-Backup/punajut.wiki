@@ -2,7 +2,7 @@
 
 Definición Caso de Uso |Autor: Juan Pablo González|  
 :---------------------:|:--------:|
-Nombre caso de uso: |   01 - LogIn              | 
+Nombre caso de uso: |   02 - Sign in              | 
 Actor: |        Usuario      | 
 Resumen:|     El usuario entra a sus cuenta de GoTravel       | 
 Precondición|       Debe tener una cuenta       | 
