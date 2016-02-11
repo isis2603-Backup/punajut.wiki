@@ -1,14 +1,14 @@
 * Eliminar un itinerario
 
-Definición Caso de Uso |Autor: Ricardo Angel|  
+Definición Caso de Uso |Autor: Rafael Cardenas|  
 :---------------------:|:--------:|
-Nombre caso de uso: |      06 - Eliminar itinerario           | 
+Nombre caso de uso: |      07 - Eliminar itinerario           | 
 Actor: |           viajero      | 
 Resumen:|              El viajero puede eliminar un itinerario   | 
 Precondición|              El itinerario existe   | 
 Curso básico de eventos: |1. EL viajero presiona el botón de eliminar itinerario                 | 
                          |2. ...                 | 
-Postcondición: |           el itinerario ha sido eliminado       | 
+Postcondición: |           el itinerario ha sido eliminado junto a su respectiva timeLine      | 
 Caminos de excepción: |                 |
 
-Adjuntar borrador de pantalla
+[Borrador  pantalla](http://fotos.subefotos.com/537b8b679f729a5b15d2d31b3e49737bo.jpg)
