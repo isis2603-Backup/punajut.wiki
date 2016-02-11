@@ -1,8 +1,8 @@
-* Editar un itinerario
+* Crear itinerario
 
 Definición Caso de Uso |Autor: Ricardo Angel|  
 :---------------------:|:--------:|
-Nombre caso de uso: |  05 - Crear nuevo itinerario    | 
+Nombre caso de uso: |  03 - Crear itinerario    | 
 Actor: |    Viajero             | 
 Resumen:|           EL usuario crea un nuevo itinerario      | 
 Precondición|   El usuario existe   | 
