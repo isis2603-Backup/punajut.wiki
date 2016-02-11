@@ -13,4 +13,4 @@ Curso básico de eventos: |1.el usuario selecciona un itinerario                
 Postcondición: |       El sistema   actualiza el mapa cada vez que se agregue una actividad al itinerario        | 
 Caminos de excepción: |         El usuario supera la cantidad de puntos que ofrece el Api de google Maps        |
 
-Adjuntar borrador de pantalla
+[Borrador pantalla](http://fotos.subefotos.com/bca621274887ef1bcd72fb8e4c697e81o.jpg)
