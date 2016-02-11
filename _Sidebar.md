@@ -10,7 +10,7 @@
      * [Escoger continente](Escoger continente)
      * [Escoger ciudad](Escoger ciudad)
      * [Eliminar itinerario](Eliminar itinerario)
-     * [Calificar una actividad](Calificar una actividad)
+     * [Calificar una actividad](Calificar actividad)
      * [Buscar actividad](Buscar actividad)
      * [Añadir recuerdo](Añadir recuerdo)
      * [Ver otros itinerarios](Ver otros itinerarios)
