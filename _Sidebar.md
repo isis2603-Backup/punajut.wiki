@@ -7,6 +7,8 @@
      * [Sign up](Editar perfil)
      * [Sign in](Login)
      * [Crear un itinerario](Crear un itinerario)
+     * [Escoger continente]()
+     * [Escoger ciudad]()
      * [Editar un itinerario](Editar un itinerario)
      * [Eliminar un itinerario](Eliminar un itinerario)
      * [Calificar una actividad](Calificar una actividad)
