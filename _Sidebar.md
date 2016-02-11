@@ -4,8 +4,8 @@
 * Ciclo 1
   * [UML Consolidado](UML Consolidado)
   * [Casos de uso](Casos de uso)
-     * [Login](Login)
-     * [Editar perfil](Editar perfil)
+     * [Sign up](Editar perfil)
+     * [Sign in](Login)
      * [Crear un itinerario](Crear un itinerario)
      * [Editar un itinerario](Editar un itinerario)
      * [Eliminar un itinerario](Eliminar un itinerario)
