@@ -31,7 +31,7 @@ Maria Isabel Arévalo  |201415326|Lider de planeación|172.24.99.233|mi.arevalo1
 
 ## DOCUMENTACIÓN DEL PROYECTO
 ### 1. UML consolidado
-[UML consolidado](https://api.genmymodel.com/projects/_eCMqoL-OEeWkXZVdRuuz2A/diagrams/_eCNRs7-OEeWkXZVdRuuz2A/jpeg)
+[UML consolidado](UML Consolidado)
 
 ### 2. Diagrama de casos de uso
 [Casos de uso](Casos de uso)
