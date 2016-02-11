@@ -2,7 +2,7 @@
 
 Definición Caso de Uso |Autor: Juan Pablo González|  
 :---------------------:|:--------:|
-Nombre caso de uso: |     02 - SignUp       | 
+Nombre caso de uso: |     01 - Sign up       | 
 Actor: |     Usuario      | 
 Resumen:|      crea una cuenta      | 
 Precondición|       tener email       | 
