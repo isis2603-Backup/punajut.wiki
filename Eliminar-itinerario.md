@@ -2,7 +2,7 @@
 
 Definición Caso de Uso |Autor: Rafael Cardenas|  
 :---------------------:|:--------:|
-Nombre caso de uso: |      07 - Eliminar itinerario           | 
+Nombre caso de uso: |      04 - Eliminar itinerario           | 
 Actor: |           viajero      | 
 Resumen:|              El viajero puede eliminar un itinerario   | 
 Precondición|              El itinerario existe   | 
