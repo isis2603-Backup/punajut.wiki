@@ -8,6 +8,8 @@ Estos son los casos de uso clasificados por módulos
 * [03 - Crear itinerario](Crear itinerario)
 * [04 - Eliminar itinerario](Eliminar itinerario)
 * [05 - Ver otros itinerarios](Ver otros itinerarios)
+
+**MÓDULO 3 - EVENTOS**
 * [06 - Buscar actividad](Buscar actividad)
 * [07 - Calificar una actividad](Calificar actividad)
 * [08 - Añadir recuerdo](Añadir recuerdo)
@@ -16,8 +18,6 @@ Estos son los casos de uso clasificados por módulos
 * [11 - Ver timeline](Ver timeline)
 * [12 - Ver itinerario como mapa](Ver itinerario como mapa)
 * [13 - Comentar sobre una actividad](Comentar sobre una actividad)
-
-**MÓDULO 3 - EVENTOS**
 
 **MÓDULO 4 - FORO**
 
