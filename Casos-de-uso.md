@@ -17,7 +17,9 @@ Estos son los casos de uso clasificados por módulos
 * [12 - Ver itinerario como mapa](Ver itinerario como mapa)
 * [13 - Comentar sobre una actividad](Comentar sobre una actividad)
 
-**MÓDULO 1 - FORO**
+**MÓDULO 3 - EVENTOS**
+
+**MÓDULO 4 - FORO**
 
 
 
