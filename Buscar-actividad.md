@@ -2,7 +2,7 @@
 
 Definición Caso de Uso |Autora: María Arévalo|  
 :---------------------:|:--------:|
-Nombre caso de uso: |    08 - Buscar actividad             | 
+Nombre caso de uso: |    06 - Buscar actividad             | 
 Actor: |   Viajero              | 
 Resumen:|    El viajero busca una actividad de su interés             | 
 Precondición|                 | 
