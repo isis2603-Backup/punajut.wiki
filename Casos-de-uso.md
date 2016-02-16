@@ -1,8 +1,10 @@
 Estos son los casos de uso clasificados por módulos
 
-**MÓDULO 1 - ITINERARIO**
+**MÓDULO 1 - USUARIO**
 * [01 - Sign up](Sign up)
 * [02 - Sign in](Sign in)
+
+**MÓDULO 2 - ITINERARIO**
 * [03 - Crear itinerario](Crear itinerario)
 * [04 - Eliminar itinerario](Eliminar itinerario)
 * [05 - Ver otros itinerarios](Ver otros itinerarios)
@@ -14,5 +16,8 @@ Estos son los casos de uso clasificados por módulos
 * [11 - Ver timeline](Ver timeline)
 * [12 - Ver itinerario como mapa](Ver itinerario como mapa)
 * [13 - Comentar sobre una actividad](Comentar sobre una actividad)
+
+**MÓDULO 1 - FORO**
+
 
 
