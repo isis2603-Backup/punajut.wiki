@@ -2,7 +2,7 @@
 
 Definición Caso de Uso |Autora: Sofía Hernández|  
 :---------------------:|:--------:|
-Nombre caso de uso: | 09 -   Añadir recuerdo              | 
+Nombre caso de uso: | 08 -   Añadir recuerdo              | 
 Actor: |        Usuario         | 
 Resumen:|         Añade un nuevo recuerdo a los ya existentes.        | 
 Precondición|      Debe haber al menos un itinerario.           | 
