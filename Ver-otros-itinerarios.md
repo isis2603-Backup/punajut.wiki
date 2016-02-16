@@ -2,7 +2,7 @@
 
 Definición Caso de Uso |Autora: Sofía Hernández|  
 :---------------------:|:--------:|
-Nombre caso de uso: |  10 - Ver otros itinerarios       | 
+Nombre caso de uso: |  05 - Ver otros itinerarios       | 
 Actor: |        Usuario         | 
 Resumen:|         Un usuario puede ver itinerarios que otros usuarios hayan hecho públicos.        | 
 Precondición|     El usuario debe tener una cuenta en GoTravel.         | 
