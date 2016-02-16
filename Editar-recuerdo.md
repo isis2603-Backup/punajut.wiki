@@ -2,7 +2,7 @@
 
 Definición Caso de Uso |Autor: Sofía Hernández|  
 :---------------------:|:--------:|
-Nombre caso de uso: |   15 - Modificar recuerdo              | 
+Nombre caso de uso: |   10 - Modificar recuerdo              | 
 Actor: |        Usuario      | 
 Resumen:|     Modifica un recuerdo      | 
 Precondición|       Debe existir al menos un recuerdo.      | 
