@@ -1,4 +1,4 @@
-Estos son los casos de uso clasificados por módulos
+Étos son los casos de uso que identificamos, clasificados por módulos:
 
 **MÓDULO 1 - USUARIO**
 * [01 - Sign up](Sign up)
