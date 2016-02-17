@@ -1,4 +1,3 @@
-* Buscar actividad
 
 Definición Caso de Uso |Autora: María Arévalo|  
 :---------------------:|:--------:|
