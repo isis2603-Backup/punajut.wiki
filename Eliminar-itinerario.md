@@ -1,4 +1,3 @@
-* Eliminar itinerario
 
 Definición Caso de Uso |Autor: Rafael Cardenas|  
 :---------------------:|:--------:|
