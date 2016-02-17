@@ -1,4 +1,3 @@
-* Ver itinerario como mapa
 
 Definición Caso de Uso |Autor: Rafael Cárdenas|  
 :---------------------:|:--------:|
