@@ -1,4 +1,3 @@
-* Iniciar sesión
 
 Definición Caso de Uso |Autor: Juan Pablo González|  
 :---------------------:|:--------:|
