@@ -9,7 +9,7 @@
 * [04 - Eliminar itinerario](Eliminar itinerario)
 * [05 - Ver otros itinerarios](Ver otros itinerarios)
 
-**MÓDULO 3 - EVENTOS**
+**MÓDULO 3 - EVENTO**
 * [06 - Buscar actividad](Buscar actividad)
 * [07 - Calificar una actividad](Calificar actividad)
 * [08 - Añadir recuerdo](Añadir recuerdo)
