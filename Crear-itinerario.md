@@ -1,4 +1,3 @@
-* Crear itinerario
 
 Definición Caso de Uso |Autor: Ricardo Angel|  
 :---------------------:|:--------:|
