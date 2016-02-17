@@ -1,4 +1,3 @@
-* Añadir recuerdo
 
 Definición Caso de Uso |Autora: Sofía Hernández|  
 :---------------------:|:--------:|
