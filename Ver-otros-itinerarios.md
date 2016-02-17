@@ -1,4 +1,3 @@
-* Ver otros itinerarios
 
 Definición Caso de Uso |Autora: Sofía Hernández|  
 :---------------------:|:--------:|
