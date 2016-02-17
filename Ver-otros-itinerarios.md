@@ -10,4 +10,4 @@ Curso básico de eventos: |1. Se selecciona la opción de ver otros itinerarios 
 Postcondición: |       Ninguna          | 
 Caminos de excepción: |       Ninguna          |
 
-Adjuntar borrador de pantalla
+**Falta imagen**
