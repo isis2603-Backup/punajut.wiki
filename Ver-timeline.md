@@ -1,4 +1,3 @@
-* Ver timeline
 
 Definición Caso de Uso |Autor: Rafael Cárdenas|  
 :---------------------:|:--------:|
@@ -11,4 +10,4 @@ Curso básico de eventos: |1. El usuario selecciona un itinerario               
 Postcondición: |      El sistema actualiza el timeLine cada vez que se hacen cambios en el itinerario al que pertenece el timeLine.           | 
 Caminos de excepción: |     1. si el usuario no ha creado un itinerario no puede observar ningún timeLine             |
 
-Adjuntar borrador de pantalla
+**Falta imagen**
