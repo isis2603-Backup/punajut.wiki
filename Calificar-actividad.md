@@ -1,4 +1,3 @@
-* Calificar una actividad
 
 Definición Caso de Uso |Autora: María Arévalo|  
 :---------------------:|:--------:|
@@ -13,4 +12,4 @@ Curso básico de eventos: |1. El viajero busca el evento a calificar            
 Postcondición: |    Evento con nueva calificación             | 
 Caminos de excepción: |   Evento inexistente         |
 
-Adjuntar borrador de pantalla
+**Falta imagen**
