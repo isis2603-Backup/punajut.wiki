@@ -1,4 +1,3 @@
-* Ver recuerdos
 
 Definición Caso de Uso |Autor: Sofía Hernández|  
 :---------------------:|:--------:|
@@ -10,3 +9,5 @@ Curso básico de eventos: |1. Selecciona la opción de ver recuerdos.        |
                          |2. Se cambia la pestaña para que se muestren los recuerdos existentes.    | 
 Postcondición: |       No tiene       | 
 Caminos de excepción: |     Puede que el usuario no tenga haya creado ningún recuerdo con anterioridad.       |
+
+**Falta imagen**
