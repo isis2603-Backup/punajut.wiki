@@ -38,3 +38,6 @@ Maria Isabel Arévalo  |201415326|Lider de planeación|172.24.99.233|mi.arevalo1
 
 ### 3. Presentación prototipo
 [Presentación prototipo](http://prezi.com/zxtmop34knsq/?utm_campaign=share&utm_medium=copy)
+
+### 4. Reflexión ciclo 1
+[Reflexión ciclo 1](Reflexión ciclo 1)
