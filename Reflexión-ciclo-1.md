@@ -4,3 +4,10 @@ El trabajo que realizamos durante el ciclo 1 fue positivo en varios aspectos, pe
 - CORREGIR ERRORES
 - HABLAR PROBLEMAS GIT
 - Orden CODIGO
+
+Para mitigar riesgos:
+- No escribir codigo por escribir.
+- Comentar codigo
+- Dedicarle tiempo a la materia
+- Distribución equitativa de trabajo (que no haya carga en la distribución de tareas).l
+
