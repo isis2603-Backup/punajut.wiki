@@ -26,3 +26,5 @@ SEGUIR HACIENDO:
 
 DEJAR DE HACER:
 - Integración de código (ha sido un poco desorganizado)
+
+
