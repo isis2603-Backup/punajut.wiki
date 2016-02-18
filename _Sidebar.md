@@ -17,4 +17,5 @@
      * [11 - Ver timeline](Ver timeline)
      * [12 - Ver itinerario como mapa](Ver itinerario como mapa)
      * [13 - Comentar sobre una actividad](Comentar sobre una actividad)
+     * [14 - Ver y publicar en foro](Foro)
   * [Presentacion prototipo](Presentacion prototipo)
