@@ -1,9 +1,10 @@
-El trabajo que realizamos durante el ciclo 1 fue positivo en varios aspectos, pero también hay cosas por mejorar. En primer lugar, algunos aspectos por mejorar son:
+El trabajo que realizamos durante el ciclo 1 fue positivo en varios aspectos, pero también hay cosas por mejorar:
 
-- SEPARAR HTML DE CSS Y JS
-- CORREGIR ERRORES
-- HABLAR PROBLEMAS GIT
-- Orden CODIGO
+1. Aspectos por mejorar:
+En primer lugar, algunos aspectos por mejorar la calidad de nuestro trabajo y eficiencia son: separar el código CSS y de JavaScript del HTML, para tener un código más organizado.  coordinar y distribuir equitativamente los trabajos.
+ 
+
+Para mitigar los riesgos, hemos pensado en que debemos procurar no escribir código "por que sí", en cambio, debemos empezar a documentar el código que escribimos para que sea fácil de entender por las otras personas. Justificar el código también puede mejorar el aspecto del código.
 
 Para mitigar riesgos:
 - No escribir codigo por escribir.
