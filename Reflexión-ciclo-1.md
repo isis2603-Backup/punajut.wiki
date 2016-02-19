@@ -14,4 +14,4 @@ Para mitigar los riesgos, hemos pensado en que debemos procurar no escribir cód
 
 **3. Hacer más de:**
 
-Es importante seguir realizando tutoriales en linea individualmente para aprender más sobre los temas vistos en clase. No nos podemos quedar únicamente con lo explicado por la profesora en clase. También, debemos seguir haciendo reuniones semanales para compartir avances en el proyecto.
+Es importante seguir realizando tutoriales en linea individualmente para aprender más sobre los temas vistos en clase. No nos podemos quedar únicamente con lo explicado por la profesora. También, debemos seguir haciendo reuniones semanales para compartir avances en el proyecto.
