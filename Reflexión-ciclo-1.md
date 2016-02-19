@@ -1,6 +1,7 @@
 El trabajo que realizamos durante el ciclo 1 fue positivo en varios aspectos, pero también hay cosas por mejorar:
 
 1. Aspectos por mejorar:
+
 En primer lugar, algunos aspectos por mejorar la calidad de nuestro trabajo y eficiencia son: separar el código CSS y de JavaScript del HTML, para tener un código más organizado.  coordinar y distribuir equitativamente los trabajos.
  
 
