@@ -4,7 +4,7 @@ El trabajo que realizamos durante el ciclo 1 fue positivo en varios aspectos, pe
 
 En primer lugar, para mejorar la calidad de nuestro trabajo, debemos separar el código CSS y JavaScript del HTML, para tener un código más organizado. Actualmente, algunas personas tienen el código HTML y JavaScript en un mismo documento y esto no es una buena práctica. Adicionalmente, debemos de mejorar en la distribución de tareas, para que la carga de trabajo sea equitativa.
 
-Otro aspecto por mejorar es seguir la estructura de directorios que se encuentra en el `ejemplo-book`. Además, debemos de usar más a menudo medios de comunicación como whatsapp para solucionar dudas o problemas entre nosotros que se presentan a la hora de usar el ambiente de desarrollo y de escribir el código.
+Otro aspecto por mejorar es seguir la estructura de directorios que se encuentra en el `ejemplo-book`. Además, debemos de usar más a menudo medios de comunicación entre nosotros para solucionar dudas o problemas que se presentan a la hora de usar el ambiente de desarrollo y de escribir el código.
 
 También se debe mejorar en el uso de los medios de comunicación como whatsapp, porque algunos comentarios en nuestro grupo de whatsapp no eran serios. Las conversaciones en el grupo de whatsapp deben ser serias, objetivas y respetuosas.
 
