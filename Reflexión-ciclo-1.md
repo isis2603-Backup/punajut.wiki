@@ -6,7 +6,7 @@ En primer lugar, para mejorar la calidad de nuestro trabajo, debemos separar el 
 
 Otro aspecto por mejorar es seguir la estructura de directorios que se encuentra en el `ejemplo-book`. Además, debemos de usar más a menudo los medios de comunicación disponibles para el trabajo en grupo como whatsapp para solucionar entre nosotros dudas o problemas que se presentan a la hora de usar el ambiente de desarrollo y de escribir el código.
 
-También se debe mejorar en el uso de los medios de comunicación como whatsapp, porque algunas de las conversaciones en el grupo durante el ciclo 1 no eran serias. Las conversaciones en el grupo de whatsapp deben ser serias, objetivas y respetuosas.
+También se debe mejorar en el uso de los medios de comunicación como whatsapp, porque algunos comentarios en nuestro grupo de whatsapp no eran serias. Las conversaciones en el grupo de whatsapp deben ser serias, objetivas y respetuosas.
 
 **2. Mitigar riesgos:**
 
