@@ -10,7 +10,7 @@ También se debe mejorar en el uso de los medios de comunicación como whatsapp,
 
 **2. Mitigar riesgos:**
 
-Para mitigar los riesgos, hemos pensado en que debemos procurar no escribir código "por que sí", en cambio, debemos empezar a documentar el código que escribimos para que sea fácil de entender. Justificar el código también puede mejorar la lectura del código. Adicionalmente, debemos hacer un "back-up" tanto del proyecto como de la wiki como medida preventiva a la pérdida inesperada de la información.
+Para mitigar los riesgos, hemos pensado en que debemos procurar no escribir código "por que sí", en cambio, debemos empezar a documentar el código que escribimos para que sea fácil de entender. Justificar el código también puede mejorar la lectura del código. Adicionalmente, debemos hacer "back-ups" con frecuencia tanto del proyecto como de la wiki como medida preventiva a la pérdida inesperada de la información.
 
 **3. Hacer más de:**
 
