@@ -8,3 +8,8 @@ El líder de soporte se debe encargar semanalmente de hacer un backup de la wiki
 
 Si alguien tiene problemas en Netbeans (le sale un aviso que no entiende, por ejemplo, al hacer push le sale un error), debe avisarle a los demás integrantes en whatsapp sobre su problema, para que los otros le ayuden.
 
+* Al inicio de cada ciclo, definir las responsabilidades de cada uno de los miembros del grupo
+
+Al inicio de cada ciclo, se debe hacer una reunión para establecer las responsabilidades de cada uno de los miembros del grupo, para que todos conozcan sus tareas y las de los otros para que no se presenten problemas como "el estudiante A y yo estábamos haciendo lo mismo".
+
+
