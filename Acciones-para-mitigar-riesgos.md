@@ -1,0 +1,1 @@
+Nuestro grupo decidió que éstas son las acciones para mitigar los riesgos:
