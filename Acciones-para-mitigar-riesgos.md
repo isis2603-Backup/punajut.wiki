@@ -14,6 +14,6 @@ Al inicio de cada ciclo, se debe hacer una reunión para establecer las responsa
 
 * Comentar el código
 
-Comentar el código permite que lo que uno escriba pueda ser entendido fácilmente por los demás integrantes, para evitar problemas como "el estudiante A borró una parte importante de mi código".  
+Comentar el código permite que lo que uno escriba pueda ser entendido fácilmente por los demás integrantes, y para evitar problemas como "el estudiante A borró una parte importante de mi código".  
 
 
