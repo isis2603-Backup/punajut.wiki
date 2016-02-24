@@ -18,4 +18,5 @@
      * [12 - Ver itinerario como mapa](Ver itinerario como mapa)
      * [13 - Comentar sobre una actividad](Comentar sobre una actividad)
   * [Presentacion prototipo](Presentacion prototipo)
+  * [Acciones para mitigar riesgos](Acciones para mitigar riesgos)
   * [Reflexión ciclo 1](Reflexión ciclo 1)  
