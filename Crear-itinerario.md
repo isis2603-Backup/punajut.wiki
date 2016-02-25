@@ -12,3 +12,8 @@ Postcondición: |    El usuario tiene un itinerario más añadido            |
 Caminos de excepción: |                 |
 
 **Falta imagen**
+
+Revisado por |Comentario|  
+:---------------------:|:--------:|
+|  slinan|El usuario debería haber iniciado sesión para poder crear el itinerario|
+|  slinan|En este caso el itinerario únicamente tendría una ciudad?|
