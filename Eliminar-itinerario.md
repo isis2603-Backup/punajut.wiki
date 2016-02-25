@@ -11,3 +11,9 @@ Postcondición: |           el itinerario ha sido eliminado junto a su respectiv
 Caminos de excepción: |                 |
 
 [Borrador  pantalla](http://fotos.subefotos.com/537b8b679f729a5b15d2d31b3e49737bo.jpg)
+
+
+Revisado por |Comentarios|  
+:---------------------:|:--------:|
+|  slinan|No se especifica cuál itinerario debería ser eliminado, ¿el usuario se encuentra en la sección de itinerarios?|
+|  slinan|El sistema debería validar con el usuario que realmente quiere eliminar el itinerario|
