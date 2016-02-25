@@ -13,3 +13,9 @@ Caminos de excepción: |      1. El usuario presiona el botón enviar, pero su e
 
 
 [Borrador Pantalla](http://fotos.subefotos.com/1f46b3843282486af98b062b52ab8b86o.jpg)
+
+|Revisado por:|Comentario|
+|--------|------------|
+|  slinan|El usuario debe entrar a la página web como precondición|
+|  slinan|La postcondición es que el usuario queda registrado, no que inicia sesión (Log_in)|
+
