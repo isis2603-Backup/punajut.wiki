@@ -13,3 +13,8 @@ Caminos de excepción: |     1. El usuario ingresa un correo inválido o no regi
 
 
 [Borrador pantalla](http://fotos.subefotos.com/e24d088836ec4b76ada7601153344c1do.jpg)
+
+Revisado por |Comentario|  
+:---------------------:|:--------:|
+|  slinan|Sí tiene postcondición, el usuario ingresa al sistema|
+|  slinan|Se debe especificar la secuencia de eventos para salir del camino de excepción |
