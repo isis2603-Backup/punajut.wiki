@@ -1,6 +1,6 @@
-Definición Caso de Uso ||  
+Definición Caso de Uso |Publicar nueva discusión en foro|  
 :---------------------:|:--------:|
-Nombre caso de uso: | | 
+Nombre caso de uso: | Publicar discusión| 
 Actor: | | 
 Resumen:|   | 
 Precondición|  | 
