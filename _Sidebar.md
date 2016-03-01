@@ -6,7 +6,7 @@
   * [Casos de uso](Casos de uso)
      * [01 - Sign up](Sign up)
      * [02 - Sign in](Sign in)
-     * [03 - Crear itinerario](Crear itinerario)
+     * [03 - Editar perfil](Editar perfil)
      * [04 - Eliminar itinerario](Eliminar itinerario)
      * [05 - Ver otros itinerarios](Ver otros itinerarios)
      * [06 - Ver timeline](Ver timeline)
