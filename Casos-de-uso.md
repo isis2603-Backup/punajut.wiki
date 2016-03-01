@@ -9,7 +9,7 @@ estos son los casos de uso que identificamos, clasificados por módulos:
 **MÓDULO 2 - ITINERARIO**
 * [04 - Crear itinerario](Crear itinerario)
 * [05 - Eliminar itinerario](Eliminar itinerario)
-* [06 - Seleccionar ciudad en uh rango de fechas](Seleccionar ciudad)
+* [06 - Seleccionar ciudad en un rango de fechas](Seleccionar ciudad)
 * [07 - Calificar y comentar sobre itinerario](Calificar itinerario)
 
 **MÓDULO 3 - EVENTO MANEJO**
