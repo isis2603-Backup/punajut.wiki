@@ -1,1 +1,6 @@
-Por desarrollar
+* [Diseño API Rest MÓDULO USUARIO](Diseño API Rest MÓDULO USUARIO)
+* [Diseño API Rest MÓDULO ITINERARIO](Diseño API Rest MÓDULO ITINERARIO)
+* [Diseño API Rest MÓDULO EVENTO MANEJO](Diseño API Rest MÓDULO EVENTO MANEJO)
+* [Diseño API Rest MÓDULO EVENTO VISUAL](Diseño API Rest MÓDULO EVENTO VISUAL)
+* [Diseño API Rest MÓDULO FORO](Diseño API Rest MÓDULO FORO)
+* [Diseño API Rest MÓDULO COMUNIDAD](Diseño API Rest MÓDULO COMUNIDAD)
