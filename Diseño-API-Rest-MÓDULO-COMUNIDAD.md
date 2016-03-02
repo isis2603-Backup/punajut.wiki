@@ -4,6 +4,6 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
  **GET** |/comunidad/:id|Obtiene los atributos de una instancia de Comunidad, es decir, un itinerario público dado su ID (READ)|**@PathParam id**: Identificador del registro||Atributos de la instancia de Comunidad| 
  **POST** |/comunidad|Comparte una instancia de la entidad Comunidad, es decir, un itinerario se vuelve público||ID de la instancia de Comunidad a compartir|Instancia de Comunidad compartida|
  **POST** |/comunidad|Se publica un comentario sobre una instancia de la entidad Comentario|**@PathParam id**:ID de la instancia de Comunidad que se va a comentar. **@PathParam comentario**:Comentario de una instancia de Comunidad||Instancia de Comunidad comentada| 
- **PUT** |/comunidad/:id|Actualiza un comentario en una instancia de Comentario (UPDATE)|**@PathParam id**: Identificador del registro||Se actualiza un comentario en una instancia de Comentario|
+ **PUT** |/comunidad/:comentario|Actualiza un comentario en una instancia de Comentario (UPDATE)|**@PathParam id**: Identificador del registro||Se actualiza un comentario en una instancia de Comentario|
  **DELETE** |/comunidad/:id|Borra un itinerario del listado de itinerarios públicos (DELETE)|**@PathParam id**: Identificador del registro|| 
  **DELETE** |/comunidad/:comentario|Borra comentario asociado a un itinerario (DELETE)|**@PathParam id**: Identificador del registro||
