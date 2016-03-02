@@ -32,3 +32,9 @@
 * Ciclo 2
   * [Teamwork](https://isis2603.teamwork.com/projects/213044/overview)
   * [Diseño API Rest](Diseño API Rest)
+     * [MÓDULO USUARIO](Diseño API Rest MÓDULO USUARIO)
+     * [MÓDULO ITINERARIO](Diseño API Rest MÓDULO ITINERARIO)
+     * [MÓDULO EVENTO MANEJO](Diseño API Rest MÓDULO EVENTO MANEJO)
+     * [MÓDULO EVENTO VISUAL](Diseño API Rest MÓDULO EVENTO VISUAL)
+     * [MÓDULO FORO](Diseño API Rest MÓDULO FORO)
+     * [MÓDULO COMUNIDAD](Diseño API Rest MÓDULO COMUNIDAD)
