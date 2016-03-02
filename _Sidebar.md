@@ -33,7 +33,7 @@
   * [Teamwork](https://isis2603.teamwork.com/projects/213044/overview)
   * [Diseño API Rest](Diseño API Rest)
      * [Elemento Usuario](Diseño API Rest ELEMENTO USUARIO)
-     * [Elemento Itinerario](Diseño API Rest ELEMENTOITINERARIO)
+     * [Elemento Itinerario](Diseño API Rest ELEMENTO ITINERARIO)
      * [Elemento Evento Manejo](Diseño API Rest ELEMENTO EVENTO MANEJO)
      * [Elemento Evento Visual](Diseño API Rest ELEMENTO EVENTO VISUAL)
      * [Elemento Foro](Diseño API Rest ELEMENTO FORO)
