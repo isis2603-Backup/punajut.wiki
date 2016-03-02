@@ -30,5 +30,4 @@
   * [Reflexión ciclo 1](Reflexión ciclo 1)
 
 * Ciclo 2
-
-  *[Teamwork](https://isis2603.teamwork.com/projects/213044/overview)
+  * [Teamwork](https://isis2603.teamwork.com/projects/213044/overview)
