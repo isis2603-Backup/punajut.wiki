@@ -1,6 +1,6 @@
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 :---------------------:|:--------:|:-------:|:------:|:------:|:------:|
- **GET** ||||||
+ **GET** |/comunidad|Lista los registros de Comunidad (READ)|||Colección de registros de Comunidad|
  **GET** |||||| 
  **POST** |||||| 
  **PUT** |||||| 
