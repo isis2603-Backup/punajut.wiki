@@ -5,6 +5,4 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
  **POST** |/eventoVisual/:id/timeline|Agrega un evento a la lista de los eventos del timeline del usuario|||Instancia de evento agregada| 
 **POST** |/eventoVisual/:id/grafo|Agrega un evento a la lista de los eventos del usuario|||Instancia de evento agregada| 
  **PUT** |/eventoVisual/:id|Actualiza un evento|@PathParam id: Identificador del evento||Se actualiza el evento| 
- **DELETE** |/eventoVisual/:id|Borra un evento del listado de itinerarios del usuario(DELETE)|@PathParam id: Identificador del evento|
-
-||
+ **DELETE** |/eventoVisual/:id|Borra un evento del listado de itinerarios del usuario(DELETE)|@PathParam id: Identificador del evento|||
