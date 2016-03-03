@@ -1,9 +1,9 @@
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 :---------------------:|:--------:|:-------:|:------:|:------:|:------:|
- **GET** |/Usuario:id|obtiene un usuario cuando inicia secion|@PathParam id: Identificador del usuario|||
- **POST** |/Usuario|Crea un usuario nuevo|||| 
- **PUT** |/Usuario:id|actualiza un usuario|||| 
- **DELETE** |/Usuario:id|elimina la cuenta||||
+ **GET** |/Usuario:id|obtiene un usuario cuando inicia sesion|@PathParam id: Identificador del usuario||Atributos del usuarios aparte de los que son privados|
+ **POST** |/Usuario|Crea un usuario nuevo|entra toda la informacion necesaria para la creacion del usuario||instancia de usuario agregado y inicia sesion retornando los datos publicos| 
+ **PUT** |/Usuario:id|actualiza un usuario|@PathParam id: Identificador del usuario||Se actualiza el evento| 
+ **DELETE** |/Usuario:id|elimina la cuenta|@PathParam id: Identificador del usuario|||
 
 
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
