@@ -1,6 +1,6 @@
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 :---------------------:|:--------:|:-------:|:------:|:------:|:------:|
- **GET** |/eventoVisual|Lista los eventos del usuario (READ)|||Colección de eventos del Usuario|
+ **GET** |/eventoVisual|Lista los eventos del usuario (READ)|||Lista de los eventos |
  **GET** |/eventoVisual/:id|Obtiene todos los atributos de un evento dado su ID (READ)|@PathParam id: Identificador del evento||Atributos del evento| 
  **POST** |/eventoVisual/:id/timeline|Agrega un evento a la lista de los eventos del usuario desde el timeline|||Instancia de evento agregada| 
  **POST** |/eventoVisual/:id/grafo|Agrega un evento a la lista de los eventos del usuario desde el grafo|||Instancia de evento agregada| 
