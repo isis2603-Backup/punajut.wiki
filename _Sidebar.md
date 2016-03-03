@@ -38,3 +38,5 @@
      * [Elemento Evento Visual](Diseño API Rest ELEMENTO EVENTO VISUAL)
      * [Elemento Foro](Diseño API Rest ELEMENTO FORO)
      * [Elemento Comunidad](Diseño API Rest ELEMENTO COMUNIDAD)
+  *[Documentación API Rest](Documentación API Rest)
+     *[Elemento Evento Visual](Documentación API Rest ELEMENTO EVENTO VISUAL)
