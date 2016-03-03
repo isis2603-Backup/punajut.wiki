@@ -1,12 +1,7 @@
-| Método|URI| Acción | Parámetros | Cuerpo | Retorno|
-|------------|---------|-------------|---------------|---------|------------|
-| **GET**|/eventos| Lista los registros de Evento.<br>(READ)| **@QueryParam info:**información del evento a consultar.||Colección de registros de Evento.|
-| **GET**|/eventos/:_eventosid_|Obtiene los atributos de una instancia de Evento<br>(READ)|**@PathParam eventosid:** Identificador del registro||Atributos de la instancia de Evento|
-| **POST**|/eventos|Crear una nueva instancia de la entidad Evento <br>(CREATE)| |Atributos de la instancia de Evento a crear|Instancia de Evento creada, incluyendo su nuevo ID|
-| **PUT**|/eventos/:_eventosid_| Actualiza una instancia de la entidad Evento<br>(UPDATE)|**@PathParam eventosid:** Identificador del registro|Objeto JSON de Evento|Instancia de Evento actualizada|
-| **DELETE**|/eventos/:_eventosid_| Borra instancia de Evento en el servidor<br> (DELETE)|**@PathParam eventosid:** Identificador del registro|||
-| **GET**|/eventos/:_eventosid_/itinerario| Listar registros de itinerario (Itinerario) asociados a Evento|**@PathParam eventosid:** Identificador de instancia de Evento||Objeto JSON de Itinerario|
-| **GET**| /eventos/:_eventosid_/itinerario/:_itinerarioid_|Obtener un registro de itinerario (Itinerario) asociado a Evento|**@PathParam eventosid:** Identificador de instancia de Evento <br> **@PathParam itinerarioid:** Identificador de instancia de Itinerario||Lista de registros de Itinerario|
-| **POST**| /eventos/:_eventosid_/itinerario/:_itinerarioid_ |Asocia una instancia de Itinerario a una de Evento|**@PathParam eventosid:** Identificador de instancia de Evento <br> **@PathParam itinerarioid:** Identificador de instancia de Itinerario|Registro de itinerario para asociar a Evento|Instancia de itinerario asociada a instancia de Evento|
-| **PUT**| /eventos/:_eventosid_/itinerario |Actualización de instancia de itinerario (Itinerario) asociada a Evento| **@PathParam eventosid:** Identificador de instancia de Evento|Colección de instancias de itinerario a actualizar|Colección de instancias de itinerarios actualizadas|
-| **DELETE**| /eventos/:_eventosid_/itinerario/:_itinerarioid_ |Remueve asociación de instancias de itinerarios (Itinerario) a Evento|**@PathParam eventosid:** Identificador de instancia de Evento <br> **@PathParam itinerarioid:** Identificador de instancia de Itinerario|Colección de atributo id de itinerario a eliminar	||
+Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
+:---------------------:|:--------:|:-------:|:------:|:------:|:------:|
+ **GET** |/eventoManejo|Lista los eventos del usuario (READ)|||Colección de eventos del Usuario|
+ **GET** |/eventoManejo/:id|Obtiene los atributos de un evento, es decir, un evento  dado su ID (READ)|@PathParam id: Identificador del evento||Atributos del evento| 
+ **POST** |/eventoManejo|Agrega un evento a la lista de los eventos del usuario|||Instancia de evento agregada| 
+ **PUT** |/eventoManejo/:id|Actualiza un evento|@PathParam id: Identificador del evento||Se actualiza el evento| 
+ **DELETE** |/eventoManejo/:id|Borra un evento del listado de itinerarios del usuario(DELETE)|@PathParam id: Identificador del evento|||
