@@ -8,4 +8,4 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
  **DELETE** |/comunidad/:id|Borra un itinerario del listado de itinerarios públicos (DELETE)|**@PathParam id**: Identificador del registro|| 
  **DELETE** |/comunidad/:comentario|Borra comentario asociado a un itinerario (DELETE)|**@PathParam id**: Identificador del registro||
 
-**JSON 
+**JSON**
