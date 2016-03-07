@@ -7,3 +7,5 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
  **PUT** |/comunidad/:comentario|Actualiza un comentario en una instancia de Comentario (UPDATE)|**@PathParam id**: Identificador del registro||Se actualiza un comentario en una instancia de Comentario|
  **DELETE** |/comunidad/:id|Borra un itinerario del listado de itinerarios públicos (DELETE)|**@PathParam id**: Identificador del registro|| 
  **DELETE** |/comunidad/:comentario|Borra comentario asociado a un itinerario (DELETE)|**@PathParam id**: Identificador del registro||
+
+**JSON 
