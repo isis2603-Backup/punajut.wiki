@@ -9,3 +9,8 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
  **DELETE** |/comunidad/:comentario|Borra comentario asociado a un itinerario (DELETE)|**@PathParam id**: Identificador del registro||
 
 **JSON**
+
+`{
+   "id" : 1,    /* Long */
+   "name" : ''  /* String */
+ }`
