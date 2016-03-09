@@ -9,3 +9,12 @@
 | **POST**   	| /foro/:idCat/:idDis /:idRes 	| Crear una nueva instancia de Respuesta (CREATE) que responde a otra  instancia de Respuesta 	| **@PathParam idCat:** Identificador del registro Categoria **@PathParam idDis:** Identificador del registro Discusion **@PathParam idRes:** identificador del registro Respuesta 	|  Objeto JSON de Respuesta a crear  	|                         Objeto JSON de  Respuesta creado                        	|
 | **PUT**    	| /foro/:idCat/:idDis         	|                        Actualiza una  instancia de Discusion (UPDATE)                       	|                            **@PathParam idCat:**  Identificador del registro Categoria **@PathParam** idDis: Identificador del registro Discusion                            	|      Objeto JSON  de Discusion     	|                      Objeto JSON de  Discusion actualizado                      	|
 | **PUT**    	| /foro/:idCat/:idDis /:idRes 	|                        Actualiza una instancia de Respuesta (UPDATE)                        	| **@PathParam idCat:** Identificador del registro Categoria **@PathParam idDis:** Identificador del registro Discusion **@PathParam idRes:** identificador del registro Respuesta 	| Objeto JSON de Respuesta           	|                       Objeto JSON de Respuesta actualizado                      	|
+
+**ESTRUCTURA JSON**
+{  
+  Foro : {
+     categorias :  [{discusiones : [{respuestas : {}
+                                   ]}
+                   }]
+  }
+}
