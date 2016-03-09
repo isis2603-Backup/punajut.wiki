@@ -5,3 +5,7 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
  **POST** |/eventoManejo|Agrega un evento a la lista de los eventos del usuario|||Instancia de evento agregada| 
  **PUT** |/eventoManejo/:id|Actualiza un evento|@PathParam id: Identificador del evento||Se actualiza el evento| 
  **DELETE** |/eventoManejo/:id|Borra un evento del listado de itinerarios del usuario(DELETE)|@PathParam id: Identificador del evento|||
+
+JSON
+
+{ "id" : 1, /* Long */ "nombre" : '' /* String */ }
