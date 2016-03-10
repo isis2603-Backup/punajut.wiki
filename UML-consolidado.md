@@ -3,7 +3,4 @@
 Las entidades que identificamos son: 
 * **Viajero:** Un viajero tiene un login y un password. Otros datos del viajero son su email, edad, nombre y teléfono. Viajero tiene una relación con la clase Itinerario (un viajero puede tener varios itinerarios) y otra relación con la clase Recuerdo (el viajero puede crear recuerdos de sus viajes).
 * **Itinerario**
-* **Plan ciudad**
-* **Ciudad**
-* **Evento**
-* **Experiencia**
+* **Comunidad:** Todos los viajeros pueden acceder a "Comunidad" si ellos lo desean. "Comunidad" es una colección de itinerarios configurados como "públicos". 
