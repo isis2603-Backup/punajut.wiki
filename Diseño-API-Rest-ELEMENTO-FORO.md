@@ -15,32 +15,38 @@
 **ESTRUCTURA JSON DEL RECURSO FORO**
 <pre>
 {
+    "id": 99,
     "categorias": [
         {
+            "id": 100,
             "discusiones": [
                 {
+                    "id": 101,
                     "titulo": "",
                     "inicial": {},
                     "respuestas": [
                         {
+                            "id": 102,
                             "usuario": {
+                                "id": 103,
                                 "username": "",
                                 "posts": 0,
                                 "replies": 0,
-                                "joinDate": "10/3/2016 8:23:42"
+                                "joinDate": "10/3/2016 11:32:44"
                             },
                             "contenido": "",
                             "enrespuesta": {},
-                            "fecha": "10/3/2016 8:23:42"
+                            "fecha": "10/3/2016 11:32:44"
                         }
                     ],
                     "visitas": 0,
                     "estado": "",
                     "usuarioOP": {
+                        "id": 103,
                         "username": "",
                         "posts": 0,
                         "replies": 0,
-                        "joinDate": "10/3/2016 8:23:42"
+                        "joinDate": "10/3/2016 11:32:44"
                     }
                 }
             ]
