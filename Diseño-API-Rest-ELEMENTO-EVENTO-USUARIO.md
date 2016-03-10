@@ -1,3 +1,5 @@
+**API REST DISEÑADA POR Sofia Hernandez**
+
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 :---------------------:|:--------:|:-------:|:------:|:------:|:------:|
  **GET** |/usuario/:idUsuario/itinerario/:idItinerario/eventosCiudad/:idCiudad/eventosUsuario|Lista los eventos de una ciudad  seleccionado por el usuario (READ)|||Lista de los eventos |
