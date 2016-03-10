@@ -17,7 +17,6 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
    "id" : 1,    /* Long */
    "viajero" : ''  /* String */
    "comentario" : ''  /* String */
-
- }
+}
 </pre>
 
