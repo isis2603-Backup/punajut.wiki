@@ -15,6 +15,5 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
    "id" : 1,    /* Long */
    "name" : ''  /* String */
  }
-
 </pre>
 
