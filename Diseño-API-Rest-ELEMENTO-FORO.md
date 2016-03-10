@@ -11,10 +11,36 @@
 | **PUT**    	| /foro/:idCat/:idDis /:idRes 	|                        Actualiza una instancia de Respuesta (UPDATE)                        	| **@PathParam idCat:** Identificador del registro Categoria **@PathParam idDis:** Identificador del registro Discusion **@PathParam idRes:** identificador del registro Respuesta 	| Objeto JSON de Respuesta           	|                       Objeto JSON de Respuesta actualizado                      	|
 
 **ESTRUCTURA JSON**
-{  
-  Foro : {
-     categorias :  [{discusiones : [{respuestas : {}
-                                   ]}
-                   }]
-  }
+{
+    "categorias": [
+        {
+            "discusiones": [
+                {
+                    "titulo": "",
+                    "inicial": {},
+                    "respuestas": [
+                        {
+                            "usuario": {
+                                "username": "",
+                                "posts": 0,
+                                "replies": 0,
+                                "joinDate": "2016-03-10T13:12:17.376Z"
+                            },
+                            "contenido": "",
+                            "enrespuesta": {},
+                            "fecha": "2016-03-10T13:12:17.376Z"
+                        }
+                    ],
+                    "visitas": 0,
+                    "estado": "",
+                    "usuarioOP": {
+                        "username": "",
+                        "posts": 0,
+                        "replies": 0,
+                        "joinDate": "2016-03-10T13:12:17.376Z"
+                    }
+                }
+            ]
+        }
+    ]
 }
