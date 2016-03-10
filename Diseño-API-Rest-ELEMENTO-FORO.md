@@ -25,11 +25,11 @@
                                 "username": "",
                                 "posts": 0,
                                 "replies": 0,
-                                "joinDate": "2016-03-10T13:12:17.376Z"
+                                "joinDate": "10/3/2016 8:23:42"
                             },
                             "contenido": "",
                             "enrespuesta": {},
-                            "fecha": "2016-03-10T13:12:17.376Z"
+                            "fecha": "10/3/2016 8:23:42"
                         }
                     ],
                     "visitas": 0,
@@ -38,7 +38,7 @@
                         "username": "",
                         "posts": 0,
                         "replies": 0,
-                        "joinDate": "2016-03-10T13:12:17.376Z"
+                        "joinDate": "10/3/2016 8:23:42"
                     }
                 }
             ]
