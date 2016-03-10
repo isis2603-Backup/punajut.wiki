@@ -11,7 +11,7 @@
 | **PUT**    	| /foro/:idCat/:idDis /:idRes 	|                        Actualiza una instancia de Respuesta (UPDATE)                        	| **@PathParam idCat:** Identificador del registro Categoria **@PathParam idDis:** Identificador del registro Discusion **@PathParam idRes:** identificador del registro Respuesta 	| Objeto JSON de Respuesta           	|                       Objeto JSON de Respuesta actualizado                      	|
 
 **ESTRUCTURA JSON**
-<pre>
+<code>
 {
     "categorias": [
         {
@@ -45,4 +45,4 @@
         }
     ]
 }
-</pre>
+</code>
