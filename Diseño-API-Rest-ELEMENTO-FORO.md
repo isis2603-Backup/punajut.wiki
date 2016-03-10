@@ -10,7 +10,7 @@
 | **PUT**    	| /foro/:idCat/:idDis         	|                        Actualiza una  instancia de Discusion (UPDATE)                       	|                            **@PathParam idCat:**  Identificador del registro Categoria **@PathParam** idDis: Identificador del registro Discusion                            	|      Objeto JSON  de Discusion     	|                      Objeto JSON de  Discusion actualizado                      	|
 | **PUT**    	| /foro/:idCat/:idDis /:idRes 	|                        Actualiza una instancia de Respuesta (UPDATE)                        	| **@PathParam idCat:** Identificador del registro Categoria **@PathParam idDis:** Identificador del registro Discusion **@PathParam idRes:** identificador del registro Respuesta 	| Objeto JSON de Respuesta           	|                       Objeto JSON de Respuesta actualizado                      	|
 
-**ESTRUCTURA JSON**
+**ESTRUCTURA JSON DEL RECURSO**
 <pre>
 {
     "categorias": [
