@@ -1,3 +1,5 @@
+**API REST DISEÑADA POR Maria Arevalo**
+
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 :---------------------:|:--------:|:-------:|:------:|:------:|:------:|
  **GET** |/itinerario|Lista de los itinerarios(READ)|||Colección de itinerarios del usuario|
