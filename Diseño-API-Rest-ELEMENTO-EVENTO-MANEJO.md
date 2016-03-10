@@ -1,3 +1,5 @@
+**API REST DISEÑADA POR Rafael Cardenas**
+
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 :---------------------:|:--------:|:-------:|:------:|:------:|:------:|
  **GET** |/eventoManejo|Lista los eventos de la ciudad(READ)|||Colección de eventos del Sistema|
