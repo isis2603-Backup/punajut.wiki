@@ -1,3 +1,5 @@
+**API REST DISEÑADA POR Juan Pablo Gonzalez**
+
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 :---------------------:|:--------:|:-------:|:------:|:------:|:------:|
  **GET** |/Usuario:id|obtiene un usuario cuando inicia sesion|@PathParam id: Identificador del usuario||Atributos del usuarios aparte de los que son privados|
