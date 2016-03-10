@@ -1,3 +1,5 @@
+**API REST DISEÑADA POR Julio Poveda**
+
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 :---------------------:|:--------:|:-------:|:------:|:------:|:------:|
  **GET** |/comunidad|Lista los registros de Comunidad, es decir, los itinerarios públicos de las personas (READ)|||Colección de registros de Comunidad|
