@@ -10,7 +10,11 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 
 **JSON**
 
-`{
+<pre>
+{
    "id" : 1,    /* Long */
    "name" : ''  /* String */
- }`
+ }
+
+</pre>
+
