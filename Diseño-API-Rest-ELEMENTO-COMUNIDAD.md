@@ -15,7 +15,6 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 Si se le solicita al servidor una lista de los itinerarios públicos, el servidor retorna un arreglo de la siguiente manera:
 
 <pre>
-`
 [
   {
     "id" : 1,    /* Long */
@@ -27,5 +26,4 @@ Si se le solicita al servidor una lista de los itinerarios públicos, el servido
     "comentario" : ''  /* String */
   } /* Otros itinerarios públicos */
 ]
-`
 </pre>
