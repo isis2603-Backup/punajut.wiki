@@ -12,11 +12,19 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 
 **JSON**
 
+Si se le solicita al servidor una lista de los itinerarios públicos, el servidor retorna un arreglo de la siguiente manera:
+
 <pre>
-{
-   "id" : 1,    /* Long */
-   "viajero" : ''  /* String */
-   "comentario" : ''  /* String */
-}
+[
+  {
+    "id" : 1,    /* Long */
+    "viajero" : ''  /* String */
+    "comentario" : ''  /* String */
+  }, {
+    "id" : 1,    /* Long */
+    "viajero" : ''  /* String */
+    "comentario" : ''  /* String */
+  } /* Otros itinerarios públicos */
+]
 </pre>
 
