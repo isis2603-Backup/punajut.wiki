@@ -7,3 +7,10 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
  **POST** |/viajeros/id/itinerarios|Agrega un itinerario a la lista de itinerarios del usuario|||Itinerario agregado| 
  **PUT** |/viajeros/id/itinerarios/:id|Actualiza un itinerario|@PathParam id:Identificador del evento||Se actualiza el itinerario| 
  **DELETE** |/viajeros/id/itinerarios/:id|Borra un itinerario del llisado de itinerarios del usuario(DELETE)|@PathParam id: Identificador del itinerario|||
+
+Estructura JSON
+`{ "id": /*Long*/, 
+   "name": /*String*/, 
+   "fechaInicio": /*Date*/,
+   "fechaFin": /*Date*/
+ }`
