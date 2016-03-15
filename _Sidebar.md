@@ -34,7 +34,7 @@
   * [Diseño API Rest](Diseño API Rest)
      * [Elemento Usuario](Diseño API Rest ELEMENTO USUARIO)
      * [Elemento Itinerario](Diseño API Rest ELEMENTO ITINERARIO)
-     * [Elemento Evento Manejo](Diseño API Rest ELEMENTO EVENTO MANEJO)
+     * [Elemento Evento Ciudad](Diseño API Rest ELEMENTO EVENTO MANEJO)
      * [Elemento Evento Usuario](Diseño API Rest ELEMENTO EVENTO USUARIO)
      * [Elemento Foro](Diseño API Rest ELEMENTO FORO)
      * [Elemento Comunidad](Diseño API Rest ELEMENTO COMUNIDAD)
