@@ -1,9 +1,56 @@
-**API REST DISEÑADA POR Juan Pablo Gonzalez**
+**API REST DISEÑADA POR Ricardo Angel**
 
-Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
-:---------------------:|:--------:|:-------:|:------:|:------:|:------:|
- **GET** |/Usuario:id|obtiene un usuario cuando inicia sesion|@PathParam id: Identificador del usuario||Atributos del usuarios aparte de los que son privados|
- **POST** |/Usuario|Crea un usuario nuevo|entra toda la informacion necesaria para la creacion del usuario||instancia de usuario agregado y inicia sesion retornando los datos publicos| 
- **PUT** |/Usuario:id|actualiza un usuario|@PathParam id: Identificador del usuario||Se actualiza el evento| 
- **DELETE** |/Usuario:id|elimina la cuenta|@PathParam id: Identificador del usuario|||
+| Metodo 	| URI                         	| Acción                                                                                      	| Parametros                                                                                                                                                           	| Cuerpo                             	| Retorno                                                                         	|
+|--------	|-----------------------------	|---------------------------------------------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------------------------------	|---------------------------------------------------------------------------------	|
+| **GET**    	| /usuario|                          Obtiene todos  los objetos  JSON de usuario.                          	|                                                                                                                                                                      	|                                    	| Colección de objetos JSON   usuario y el total  de registros  en la base de datos. 	|
+| **GET**    	| /usuario/:idCat                	|         Obtener los atributos de  una instancia de usuario en formato  JSON(RETRIEVE)         	|                                                       **@PathParam idCat:**  Identificador del  registro Categoria                                                       	|                                    	|              Objeto JSON con detalle  de la instancia de Categoria              	|
+| **GET**    	| /foro/:idCat/:idDis         	|       Obtener los atributos de  una instancia de Discusion  en formato  JSON(RETRIEVE)      	|                           **@PathParam idCat:**  Identificador del  registro Categoria **@PathParam idDis**: Identificador del  registro Discusion                           	|                                    	| Objeto JSON con detalle  de la instancia de Discusion                           	|
+| **GET**    	| /foro/:idCat/:idDis /:idRes 	|       Obtener los atributos de  una instancia de Respuesta  en formato  JSON(RETRIEVE)      	| **@PathParam idCat:** Identificador del registro Categoria **@PathParam idDis:** Identificador del registro Discusion **@PathParam idRes:** identificador del registro Respuesta 	|                                    	|              Objeto JSON con detalle  de la instancia de Respuesta              	|
+| **POST**   	| /foro/:idCat/               	|                      Crear una nueva  instancia de  Discusion (CREATE)                      	|                                                        **@PathParam idCat:** identificador del registro Categoria                                                        	| Objeto JSON  de Discusion  a crear 	|                         Objeto JSON de  Discusion creado                        	|
+| **POST**   	| /foro/:idCat/:idDis         	|                      Crear una nueva  instancia de  Respuesta (CREATE)                      	|                            **@PathParam idCat:**  Identificador del registro Categoria **@PathParam idDis:** Identificador del registro Discusion                            	|  Objeto JSON de Respuesta a crear  	|                         Objeto JSON de  Respuesta creado                        	|
+| **POST**   	| /foro/:idCat/:idDis /:idRes 	| Crear una nueva instancia de Respuesta (CREATE) que responde a otra  instancia de Respuesta 	| **@PathParam idCat:** Identificador del registro Categoria **@PathParam idDis:** Identificador del registro Discusion **@PathParam idRes:** identificador del registro Respuesta 	|  Objeto JSON de Respuesta a crear  	|                         Objeto JSON de  Respuesta creado                        	|
+| **PUT**    	| /foro/:idCat/:idDis         	|                        Actualiza una  instancia de Discusion (UPDATE)                       	|                            **@PathParam idCat:**  Identificador del registro Categoria **@PathParam** idDis: Identificador del registro Discusion                            	|      Objeto JSON  de Discusion     	|                      Objeto JSON de  Discusion actualizado                      	|
+| **PUT**    	| /foro/:idCat/:idDis /:idRes 	|                        Actualiza una instancia de Respuesta (UPDATE)                        	| **@PathParam idCat:** Identificador del registro Categoria **@PathParam idDis:** Identificador del registro Discusion **@PathParam idRes:** identificador del registro Respuesta 	| Objeto JSON de Respuesta           	|                       Objeto JSON de Respuesta actualizado                      	|
 
+**ESTRUCTURA JSON DEL RECURSO FORO**
+<pre>
+{
+    "id": 99,
+    "categorias": [
+        {
+            "id": 100,
+            "discusiones": [
+                {
+                    "id": 101,
+                    "titulo": "",
+                    "inicial": {},
+                    "respuestas": [
+                        {
+                            "id": 102,
+                            "usuario": {
+                                "id": 103,
+                                "username": "",
+                                "posts": 0,
+                                "replies": 0,
+                                "joinDate": "10/3/2016 11:32:44"
+                            },
+                            "contenido": "",
+                            "enrespuesta": {},
+                            "fecha": "10/3/2016 11:32:44"
+                        }
+                    ],
+                    "visitas": 0,
+                    "estado": "",
+                    "usuarioOP": {
+                        "id": 103,
+                        "username": "",
+                        "posts": 0,
+                        "replies": 0,
+                        "joinDate": "10/3/2016 11:32:44"
+                    }
+                }
+            ]
+        }
+    ]
+}
+</pre>
