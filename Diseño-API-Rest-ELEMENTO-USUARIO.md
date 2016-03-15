@@ -15,11 +15,11 @@ ESTRUCTURA JSON:
 [
   {
     "nickname" : '',    /* string*/
-    "password" : ''  /* String */
-    "extraInfo" : ''  /* String */
-    "email" : ''  /* String */
-    "name" : ''  /* String */
+    "password" : '',  /* String */
+    "extraInfo" : '',  /* String */
+    "email" : '',  /* String */
+    "name" : '',  /* String */
     "lastName" : ''  /* String */
-  }, /* Otros itinerarios públicos */
+  } /* Otros usuarios públicos */
 ]
 </pre>
