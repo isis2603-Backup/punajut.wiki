@@ -12,5 +12,14 @@ JSON
 
 ESTRUCTURA JSON:
 <pre>
-{ "id" : , /* Long */ "nombre" : '' /* String */ }
+[
+  {
+    "nickname" : '',    /* string*/
+    "password" : ''  /* String */
+    "extraInfo" : ''  /* String */
+    "email" : ''  /* String */
+    "name" : ''  /* String */
+    "lastName" : ''  /* String */
+  }, /* Otros itinerarios públicos */
+]
 </pre>
