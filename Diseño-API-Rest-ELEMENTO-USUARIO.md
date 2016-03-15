@@ -1,54 +1,16 @@
 **API REST DISEÑADA POR Juan Pablo Gonzalez**
 
-| Metodo 	| URI                         	| Acción                                                                                      	| Parametros                                                                                                                                                           	| Cuerpo                             	| Retorno                                                                         	|
-|--------	|-----------------------------	|---------------------------------------------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------------------------------	|---------------------------------------------------------------------------------	|
-| **GET**    	| /usuario|                          Obtiene todos  los objetos  JSON de usuario.                          	|                                                                                                                                                                      	|                                    	| Colección de objetos JSON   usuario y el total  de registros  en la base de datos. 	|
-| **GET**    	| /usuario/:nickname/:password                	|         Obtener los atributos de  una instancia de usuario en formato  JSON(RETRIEVE)         	|                                                       **@PathParam idCat:**  Identificador del  registro usuario |                                    	|              Objeto JSON con detalle  de la instancia de usuario|
+Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
+:---------------------:|:--------:|:-------:|:------:|:------:|:------:|
+ **GET** |/usuario|Lista los usuario(READ)|||Colección de usuarios del Sistema|
+ **GET** |/usuario/:nickname/:password|Obtiene los atributos de un usuario, es decir, un usuario dado su nickname y su password (READ)|@PathParam nickname: Identificador del usuario@PathParam password: Segundo identificador del usuario||Atributos del evento| 
+ **POST** |/usuario|Agrega un usuario a la lista|||Instancia de usuario agregada| 
+ **PUT** |/usuario/:id|Actualiza un usuario|@PathParam id: Identificador del usuario||Se actualiza el usuario| 
+ **DELETE** |/usuario/:nickname/:password|Borra un usuario del listado(DELETE)|@PathParam nickname: Identificador del usuario@PathParam password: Segundo identificador del usuario|||
 
-| **POST**   	| /usuario/:nickname/               	|                      Crear una nueva  instancia de  usuario (CREATE)                      	|                                                        **@PathParam idCat:** identificador del registro usuario | Objeto JSON  de Discusion  a crear 	|                         Objeto JSON de  Discusion creado                        	|
+JSON
 
-| **PUT**    	| /usuario/:password         	|                        Actualiza una  instancia de usuario(UPDATE)                       	|                            **@PathParam nickname:**  Identificador del usuario**@PathParam** password: Identificador del usuario |      Objeto JSON  de Discusion     	|                      Objeto JSON de  Discusion actualizado                      	|
-
-
-**ESTRUCTURA JSON DEL RECURSO FORO**
+ESTRUCTURA JSON:
 <pre>
-{
-    "id": 99,
-    "categorias": [
-        {
-            "id": 100,
-            "discusiones": [
-                {
-                    "id": 101,
-                    "titulo": "",
-                    "inicial": {},
-                    "respuestas": [
-                        {
-                            "id": 102,
-                            "usuario": {
-                                "id": 103,
-                                "username": "",
-                                "posts": 0,
-                                "replies": 0,
-                                "joinDate": "10/3/2016 11:32:44"
-                            },
-                            "contenido": "",
-                            "enrespuesta": {},
-                            "fecha": "10/3/2016 11:32:44"
-                        }
-                    ],
-                    "visitas": 0,
-                    "estado": "",
-                    "usuarioOP": {
-                        "id": 103,
-                        "username": "",
-                        "posts": 0,
-                        "replies": 0,
-                        "joinDate": "10/3/2016 11:32:44"
-                    }
-                }
-            ]
-        }
-    ]
-}
+{ "id" : , /* Long */ "nombre" : '' /* String */ }
 </pre>
