@@ -38,5 +38,5 @@
      * [Elemento Evento Usuario](Diseño API Rest ELEMENTO EVENTO USUARIO)
      * [Elemento Foro](Diseño API Rest ELEMENTO FORO)
      * [Elemento Comunidad](Diseño API Rest ELEMENTO COMUNIDAD)
-  *[Presentación cierre ciclo 2](Presentacion cierre ciclo 2)
+  * [Presentación cierre ciclo 2](Presentacion cierre ciclo 2)
   
