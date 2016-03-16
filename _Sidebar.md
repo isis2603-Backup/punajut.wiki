@@ -39,4 +39,6 @@
      * [Elemento Foro](Diseño API Rest ELEMENTO FORO)
      * [Elemento Comunidad](Diseño API Rest ELEMENTO COMUNIDAD)
   * [Presentación cierre ciclo 2](Presentacion cierre ciclo 2)
+  * [Informe planeación](Informe planeacion)
+  * [Reflexión ciclo 2](Reflexion ciclo 2)
   
