@@ -7,7 +7,7 @@ Algunos requests de éste recurso son:
 * Obtener la lista de los itinerarios (GET)
 * Obtener los atributos de un itinerario dado su id (GET)
 * Agregar un nuevo itinerario a la comunidad (POST)
-* Eliminar un itinerario de la comunidad(DELETE)
+* Eliminar un itinerario de la comunidad (DELETE)
 
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 :---------------------:|:--------:|:-------:|:------:|:------:|:------:|
