@@ -36,3 +36,9 @@ Si se le solicita al servidor una lista de los itinerarios públicos, el servido
   } /* Otros itinerarios públicos */
 ]
 </pre>
+
+**DIAGRAMA DE SECUENCIA**
+
+Éste diagrama de secuencia corresponde al request que pide los itinerarios establecidos como públicos (no retorna todos al mismo tiempo, únicamente retorna los 5 primeros para visualizarlos).
+
+
