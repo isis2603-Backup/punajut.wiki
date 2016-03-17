@@ -8,11 +8,14 @@ Durante el ciclo 2, se nos presentaron algunos problemas. Uno de ellos fue con e
 * Aprovechar las facilidades que ofrece TeamWork para establecer un plan de trabajo más organizado.
 * Hacer back-ups semanales
 * Registrar tiempos de trabajo en TeamWork, para hacer un seguimiento al trabajo de cada miembro del grupo
+* Programar con anticipación las tareas por realizar.
 
 **2. Mitigar riesgos:**
 
+Para mitigar los riesgos, debemos planear y realizar con anticipación las pruebas de ejecución del proyecto, para no tener resultados inesperados al presentar el proyecto.
+
 **3. Hacer más de:**
 
-* Complementar los temas vistos en clase con tutoriales
-* Ayudar a los compañeros en caso de presentar dificultades con las herramientas de desarrollo
-* Aprovechar las facilidades de TeamWork para registrar los tiempos de trabajo y analizar el rendimiento de cada integrante del grupo
+* Complementar los temas vistos en clase con tutoriales.
+* Ayudar a los compañeros en caso de presentar dificultades con las herramientas de desarrollo.
+* Aprovechar las facilidades de TeamWork para registrar los tiempos de trabajo y analizar el rendimiento de cada integrante del grupo.
