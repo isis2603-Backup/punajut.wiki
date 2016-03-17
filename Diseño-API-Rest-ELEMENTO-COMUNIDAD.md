@@ -1,5 +1,7 @@
 **API REST DISEÑADA POR Julio Poveda**
 
+Definimos el recurso Comunidad para que un viajero no sólo vea sus itinerarios, sino que también pueda ver los itinerarios de otros viajeros para opinar sobre éstos y realizar un viaje con base en uno de ellos.
+
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 :---------------------:|:--------:|:-------:|:------:|:------:|:------:|
  **GET** |/comunidades|Lista los registros de Comunidad, es decir, los itinerarios públicos de las personas (READ)|||Colección de registros de Comunidad|
