@@ -32,7 +32,7 @@
 * Ciclo 2
   * [Teamwork](https://isis2603.teamwork.com/projects/213044/overview)
   * [Diseño API Rest](Diseño API Rest)
-     * [Recurso Usuario](Diseño API Rest ELEMENTO USUARIO)
+     * [Recurso Viajero](Diseño API Rest ELEMENTO VIAJERO)
      * [Recurso Itinerario](Diseño API Rest ELEMENTO ITINERARIO)
      * [Recurso Evento ](Diseño API Rest ELEMENTO EVENTO MANEJO)
      * [Recurso Evento Viajero](Diseño API Rest ELEMENTO EVENTO VIAJERO)
