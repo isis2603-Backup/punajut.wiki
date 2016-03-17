@@ -1,4 +1,4 @@
-* [Diseño API Rest RECURSO USUARIO - Juan Pablo Gonzalez](Diseño API Rest ELEMENTO USUARIO)
+* [Diseño API Rest RECURSO VIAJERO - Juan Pablo Gonzalez](Diseño API Rest ELEMENTO VIAJERO)
 * [Diseño API Rest RECURSO ITINERARIO - Maria Arevalo](Diseño API Rest ELEMENTO ITINERARIO)
 * [Diseño API Rest RECURSO EVENTO MANEJO - Rafael Cárdenas](Diseño API Rest ELEMENTO EVENTO MANEJO)
 * [Diseño API Rest RECURSO EVENTO VIAJERO - Sofía Hernández](Diseño API Rest ELEMENTO EVENTO VIAJERO)
