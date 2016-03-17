@@ -2,17 +2,13 @@ Durante el ciclo 2, se nos presentaron algunos problemas. Uno de ellos fue con e
 
 **1. Aspectos por mejorar:**
 
-* Coordinar reuniones a las que puedan asistir TODOS los integrantes del grupo.
-* Código más organizado y comentado
-* Puntualidad a la hora de cumplir con las tareas planteadas en teamwork
-* Aprovechar las facilidades que ofrece TeamWork para establecer un plan de trabajo más organizado.
-* Hacer back-ups semanales
-* Registrar tiempos de trabajo en TeamWork, para hacer un seguimiento al trabajo de cada miembro del grupo
-* Programar con anticipación las tareas por realizar.
+Para mejorar la calidad de nuestro trabajo, debemos coordinar reuniones a las que puedan asistir TODOS los integrantes del grupo, para que cada integrante se entere de lo que le toca hacer y de las responsabilidades de los demás. Adicionalmente, tenemos que escribir un código más organizado y comentarlo, para que sea fácil entenderlo y detectar errores en la funcionalidad del proyecto. Además, debemos ser más puntuales a la hora de cumplir con las tareas planeadas en TeamWork, y no aplazar responsabilidades para la última semana del ciclo.
+
+Otro aspecto en que debemos mejorar es aprovechar aún más las facilidades que ofrece TeamWork, para establecer un plan de trabajo aún más organizado y para hacer un seguimiento al trabajo realizado de todos los miembros del grupo con base en los tiempos de trabajo registrados.
 
 **2. Mitigar riesgos:**
 
-Para mitigar los riesgos, debemos planear y realizar con anticipación las pruebas de ejecución del proyecto, para no tener resultados inesperados al presentar el proyecto.
+Para mitigar los riesgos, debemos planear y realizar con anticipación las pruebas de ejecución del proyecto, para no tener resultados inesperados al presentar el proyecto. Además, debemos hacer backups semanales para evitar el riesgo de perder toda la información del proyecto. Durante éste ciclo no se realizaron backups de la wiki, por lo que tenemos que mejorar en este aspecto. El principal responsable de hacer los backups es el lider de soporte.
 
 **3. Hacer más de:**
 
