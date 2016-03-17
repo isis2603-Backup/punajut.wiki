@@ -9,3 +9,7 @@ Durante el ciclo 2, se nos presentaron algunos problemas. Uno de ellos fue con e
 * Hacer back-ups semanales
 
 2. Hacer más de:
+
+Complementar los temas vistos en clase con tutoriales
+Ayudar a los compañeros en caso de presentar dificultades con las herramientas de desarrollo
+Aprovechar las facilidades de TeamWork para registrar los tiempos de trabajo y analizar el rendimiento de cada integrante del grupo
