@@ -2,11 +2,11 @@
 
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 :---------------------:|:--------:|:-------:|:------:|:------:|:------:|
- **GET** |/usuario|Lista los usuario(READ)|||Colección de usuarios del Sistema|
- **GET** |/usuario/:nickname/:password|Obtiene los atributos de un usuario, es decir, un usuario dado su nickname y su password (READ)|@PathParam nickname: Identificador del usuario@PathParam password: Segundo identificador del usuario||Atributos del evento| 
- **POST** |/usuario|Agrega un usuario a la lista||Objeto JSON de Respuesta a crear|Instancia de usuario agregada| 
- **PUT** |/usuario/:id|Actualiza un usuario|@PathParam id: Identificador del usuario|Objeto JSON de Respuesta a crear|Se actualiza el usuario| 
- **DELETE** |/usuario/:nickname/:password|Borra un usuario del listado(DELETE)|@PathParam nickname: Identificador del usuario@PathParam password: Segundo identificador del usuario|||
+ **GET** |/viajero|Lista los usuario(READ)|||Colección de usuarios del Sistema|
+ **GET** |/viajero/:nickname/:password|Obtiene los atributos de un usuario, es decir, un usuario dado su nickname y su password (READ)|@PathParam nickname: Identificador del viajero@PathParam password: Segundo identificador del viajero||Atributos del evento| 
+ **POST** |/viajero|Agrega un viajero a la lista||Objeto JSON de Respuesta a crear|Instancia de viajero agregada| 
+ **PUT** |/viajero/:id|Actualiza un viajero|@PathParam id: Identificador del usuario|Objeto JSON de Respuesta a crear|Se actualiza el viajero| 
+ **DELETE** |/viajero/:nickname/:password|Borra un viajero del listado(DELETE)|@PathParam nickname: Identificador del usuario@PathParam password: Segundo identificador del viajero|||
 
 JSON
 
