@@ -1,6 +1,7 @@
 * [Diseño API Rest RECURSO USUARIO - Juan Pablo Gonzalez](Diseño API Rest ELEMENTO USUARIO)
 * [Diseño API Rest RECURSO ITINERARIO - Maria Arevalo](Diseño API Rest ELEMENTO ITINERARIO)
 * [Diseño API Rest RECURSO EVENTO MANEJO - Rafael Cárdenas](Diseño API Rest ELEMENTO EVENTO MANEJO)
-* [Diseño API Rest RECURSO EVENTO VIAJERO - Sofia Hernandez](Diseño API Rest ELEMENTO EVENTO VIAJERO)
+* [Diseño API Rest RECURSO EVENTO VIAJERO - Sofía Hernández](Diseño API Rest ELEMENTO EVENTO VIAJERO)
+* [Diseño API Rest RECURSO CIUDAD - Sofía Hernández](Diseño API Rest ELEMENTO CIUDAD)
 * [Diseño API Rest RECURSO FORO - Ricardo Angel](Diseño API Rest ELEMENTO FORO)
 * [Diseño API Rest RECURSO COMUNIDAD - Julio Poveda](Diseño API Rest ELEMENTO COMUNIDAD)
