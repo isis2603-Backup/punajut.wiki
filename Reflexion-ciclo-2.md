@@ -1,6 +1,6 @@
 Durante el ciclo 2, se nos presentaron algunos problemas. Uno de ellos fue con el uso de multi vistas, que nos bloqueó la funcionalidad del proyecto por algunas semanas. Otro problema que tuvimos fue con la asignación de tareas en Team Work. Cuando empezamos a utilizar TeamWork, cada integrante del grupo subió el archivo con las tareas propuesto por la profesora y al realizar esto, se desorganizaron todas las tareas que se habían registrado. 
 
-1. Aspectos por mejorar:
+**1. Aspectos por mejorar:**
 
 * Coordinar reuniones a las que puedan asistir TODOS los integrantes del grupo.
 * Código más organizado y comentado
@@ -8,7 +8,9 @@ Durante el ciclo 2, se nos presentaron algunos problemas. Uno de ellos fue con e
 * Aprovechar las facilidades que ofrece TeamWork para establecer un plan de trabajo más organizado.
 * Hacer back-ups semanales
 
-2. Hacer más de:
+**2. Mitigar riesgos:**
+
+**3. Hacer más de:**
 
 Complementar los temas vistos en clase con tutoriales
 Ayudar a los compañeros en caso de presentar dificultades con las herramientas de desarrollo
