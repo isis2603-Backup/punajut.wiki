@@ -5,7 +5,7 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
  **GET** |/viajeros/:idViajero/itinerarios/:idItinerario/eventosCiudad|Lista los eventos de la ciudad(READ)|||Colección de eventos de la ciudad|
  **POST** |/viajeros/:idViajero/itinerarios/:idItinerario/eventosCiudad/:evento|Agrega un evento a la lista de los eventos de la ciudad||Objeto JSON de Respuesta a crear|Instancia de evento agregada| 
  **PUT** |/viajeros/:idViajero/itinerarios/:idItinerario/eventosCiudad/:idEventoCiudad|Actualiza el evento cuyo id entra por parametro en la lista de los eventos de la ciudad|@PathParam id: Identificador del evento||Se actualiza el evento| 
- **DELETE** |/ciajeros/:idViajero/itinerarios/:idItinerario/eventosCiudad/:idEventoCiudad|Borra el evento cuyo id entra por parametro de la lista de eventos  de la ciudad(DELETE)|@PathParam id: Identificador del evento|||
+ **DELETE** |/viajeros/:idViajero/itinerarios/:idItinerario/eventosCiudad/:idEventoCiudad|Borra el evento cuyo id entra por parametro de la lista de eventos  de la ciudad(DELETE)|@PathParam id: Identificador del evento|||
 
 JSON
 
