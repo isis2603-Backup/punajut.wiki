@@ -12,7 +12,4 @@ Para mitigar los riesgos, debemos planear y realizar con anticipación las prueb
 
 **3. Hacer más de:**
 
-Para tener mejores resultados en el próximo ciclo, debemos seguir complementando los temas vistos en clase para afianzar los conocimientos y habilidades para el desarrollo del proyecto. Ver tutoriales en linea es una buena forma de profundizar los temas vistos en clase.
-
-* Ayudar a los compañeros en caso de presentar dificultades con las herramientas de desarrollo.
-* Aprovechar las facilidades de TeamWork para registrar los tiempos de trabajo y analizar el rendimiento de cada integrante del grupo.
+Para tener mejores resultados en el próximo ciclo, debemos seguir complementando los temas vistos en clase para afianzar los conocimientos y habilidades para el desarrollo del proyecto. Ver tutoriales en linea es una buena forma de profundizar los temas vistos en clase. Además, el grupo debe seguir apoyándose en caso de que un integrante tenga dificultades con las herramientas de desarrollo o si no entiende el tema. Para el próximo ciclo, debemos seguir usando TeamWork para tener una planeación de trabajo más organizada y para monitorear que todos los integrantes del grupo estén cumpliendo con sus responsabilidades (entrega de trabajos a tiempo y de buena calidad).
