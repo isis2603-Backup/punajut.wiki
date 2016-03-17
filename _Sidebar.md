@@ -35,7 +35,7 @@
      * [Recurso Usuario](Diseño API Rest ELEMENTO USUARIO)
      * [Recurso Itinerario](Diseño API Rest ELEMENTO ITINERARIO)
      * [Recurso Evento ](Diseño API Rest ELEMENTO EVENTO MANEJO)
-     * [Recurso Evento Usuario](Diseño API Rest ELEMENTO EVENTO VIAJERO)
+     * [Recurso Evento Viajero](Diseño API Rest ELEMENTO EVENTO VIAJERO)
      * [Recurso Foro](Diseño API Rest ELEMENTO FORO)
      * [Recurso Comunidad](Diseño API Rest ELEMENTO COMUNIDAD)
   * [Presentación cierre ciclo 2](Presentacion cierre ciclo 2)
