@@ -12,6 +12,7 @@ Para mitigar los riesgos, debemos planear y realizar con anticipación las prueb
 
 **3. Hacer más de:**
 
-* Complementar los temas vistos en clase con tutoriales.
+Para tener mejores resultados en el próximo ciclo, debemos seguir complementando los temas vistos en clase para afianzar los conocimientos y habilidades para el desarrollo del proyecto. Ver tutoriales en linea es una buena forma de profundizar los temas vistos en clase.
+
 * Ayudar a los compañeros en caso de presentar dificultades con las herramientas de desarrollo.
 * Aprovechar las facilidades de TeamWork para registrar los tiempos de trabajo y analizar el rendimiento de cada integrante del grupo.
