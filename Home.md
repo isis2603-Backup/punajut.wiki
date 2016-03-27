@@ -27,23 +27,21 @@ Maria Isabel Arévalo  |201415326|Lider de soporte|172.24.99.233|mi.arevalo10|
 
 Éstos son nuestros objetivos para el ciclo 2:
 * Diseñar adecuadamente el API Rest para asignar responsabilidades
+* Utilizar de manera adecuada teamwork para planear las tareas por elaborar
 
+Éstos son nuestros objetivos para el ciclo 3:
+* Implementar de manera completa y funcional al menos un requerimiento por cada miembro del grupo
+* Realizar de manera adecuada un proceso de estimación inicial en teamwork para realizar la planeación y seguimiento del ciclo  
 
 ## Cronograma de actividades
 [Cronograma de actividades](Cronograma actividades)
 
 ## DOCUMENTACIÓN DEL PROYECTO
-### 1. UML consolidado
-[UML consolidado](UML consolidado)
+### 1. Ciclo 1
+[Ciclo 1](Ciclo 1)
 
-### 2. Diagrama de casos de uso
-[Casos de uso](Casos de uso)
+### 2. Ciclo 2
+[Ciclo 2](Ciclo 2)
 
-### 3. Presentación prototipo
-[Presentación prototipo](http://prezi.com/zxtmop34knsq/?utm_campaign=share&utm_medium=copy)
-
-### 4. Reflexión ciclo 1
-[Reflexión ciclo 1](Reflexión ciclo 1)
-
-### 5. Diseño API Rest
-[Diseño API Rest](Diseño API Rest)
+### 3. Ciclo 3
+[Ciclo 3](Ciclo 3)
