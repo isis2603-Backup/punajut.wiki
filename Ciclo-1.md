@@ -1,10 +1,10 @@
 **Ciclo 1: prototipar e iniciar proyecto web**
 
-Objetivos del ciclo:
-* Identificar y especificar los requerimientos funcionales y no funcionales del enunciado del proyecto.
-* Documentar los casos de uso de la aplicación.
-* Implementar los archivos HTML, CSS y JavaScript correspondientes a la aplicación web transaccional GoTravel
-  
+Éstos son nuestro objetivos para el ciclo 1:
+- Identificar y especificar los requerimientos funcionales y no funcionales del enunciado del proyecto.
+- Documentar los casos de uso de la aplicación.
+- Implementar los archivos HTML, CSS y JavaScript correspondientes a la aplicación web transaccional GoTravel
+
   * [UML consolidado](UML consolidado)
   * [Casos de uso](Casos de uso)
      * [01 - Sign up](Sign up)
