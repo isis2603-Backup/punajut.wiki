@@ -1,0 +1,1 @@
+Definir al menos 1 requerimiento nuevo por cada integrante
