@@ -1,4 +1,8 @@
-  * [Teamwork](https://isis2603.teamwork.com/projects/213044/overview)
+**Ciclo 2: diseño e implementación API Rest. Básico desarrollo backend**
+
+Nuestros objetivos para el ciclo 2 son: diseñar adecuadamente el API Rest para asignar responsabilidades y utilizar de manera adecuada teamwork para planear las tareas por elaborar
+
+ * [Teamwork](https://isis2603.teamwork.com/projects/213044/overview)
   * [Diseño API Rest](Diseño API Rest)
      * [Recurso Viajero](Diseño API Rest ELEMENTO VIAJERO)
      * [Recurso Itinerario](Diseño API Rest ELEMENTO ITINERARIO)
