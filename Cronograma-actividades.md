@@ -1,12 +1,12 @@
-**CRONOGRAMA DE ACTIVIDADES CICLO 1**
-
-### SEMANA 4 - 11-18 DE FEBRERO
-[11-18 de Febrero](https://docs.google.com/spreadsheets/d/1838dcR_UzfbuUn7tPM2HWNG1eWjlO2JnqvZMtB0dJ6U/pubhtml)
+# CRONOGRAMA DE ACTIVIDADES CICLO 1
 
 ### SEMANA 3 - 4-11 DE FEBRERO
 
 Para mayor facilidad nuestro cronograma de actividades se encuentra en una hoja de calculo de google drive.
 [Cronograma](https://docs.google.com/spreadsheets/d/1838dcR_UzfbuUn7tPM2HWNG1eWjlO2JnqvZMtB0dJ6U/pubhtml)
+
+### SEMANA 4 - 11-18 DE FEBRERO
+[11-18 de Febrero](https://docs.google.com/spreadsheets/d/1838dcR_UzfbuUn7tPM2HWNG1eWjlO2JnqvZMtB0dJ6U/pubhtml)
 
 ### SEMANA 2 - 29 DE ENERO - 4 DE FEBRERO
 Actividades                | Duración | Viernes 29 | Sábado 30 | Domingo 31 | Lunes 1 | Martes 2 | Miércoles 3 | Jueves 4
