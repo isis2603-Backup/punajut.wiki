@@ -1,6 +1,4 @@
 # Contenido
-* General
-  * [Cronograma de actividades](Cronograma actividades) 
 * Ciclo 1
   * [UML consolidado](UML consolidado)
   * [Casos de uso](Casos de uso)
