@@ -1,7 +1,7 @@
 * [Diseño API Rest RECURSO VIAJERO - Juan Pablo Gonzalez](Diseño API Rest ELEMENTO VIAJERO)
 * [Diseño API Rest RECURSO ITINERARIO - Maria Arevalo](Diseño API Rest ELEMENTO ITINERARIO)
 * [Diseño API Rest RECURSO VISITA CIUDAD - Ricardo Angel](Diseño API Rest ELEMENTO VISITA CIUDAD)
-* [Diseño API Rest RECURSO CIUDAD - Julio Poveda](Diseño API Rest ELEMENTO CIUD)
+* [Diseño API Rest RECURSO CIUDAD - Julio Poveda](Diseño API Rest ELEMENTO CIUDAD)
 * [Diseño API Rest RECURSO EVENTO VIAJERO - Sofía Hernández](Diseño API Rest ELEMENTO EVENTO VIAJERO)
 * [Diseño API Rest RECURSO EVENTO - Rafael Cárdenas](Diseño API Rest ELEMENTO EVENTO)
 
