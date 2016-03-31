@@ -3,6 +3,7 @@
 Nuestros objetivos para el ciclo 1 son: identificar y especificar los requerimientos funcionales y no funcionales del enunciado del proyecto, documentar los casos de uso de la aplicación e implementar los archivos HTML, CSS y JavaScript correspondientes a la aplicación web transaccional GoTravel.
 
   * [UML consolidado](UML consolidado)
+  * [Cronograma](Cronograma actividades)
   * [Casos de uso](Casos de uso)
      * [01 - Sign up](Sign up)
      * [02 - Sign in](Sign in)
