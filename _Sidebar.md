@@ -36,7 +36,7 @@
      * [Recurso Itinerario](Diseño API Rest ELEMENTO ITINERARIO)
      * [Recurso Evento ](Diseño API Rest ELEMENTO EVENTO)
      * [Recurso Evento Viajero](Diseño API Rest ELEMENTO EVENTO VIAJERO)
-     * [Recurso Ciudad](Diseño API Rest ELEMENTO CIUDAD)
+     * [Recurso Ciudad](Diseño API Rest ELEMENTO CIUDAD1)
      * [Recurso Foro](Diseño API Rest ELEMENTO FORO)
      * [Recurso Comunidad](Diseño API Rest ELEMENTO COMUNIDAD)
   * [Presentación cierre ciclo 2](Presentacion cierre ciclo 2)
