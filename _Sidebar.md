@@ -1,6 +1,7 @@
 # Contenido
 * Ciclo 1
   * [UML consolidado](UML consolidado)
+  * [Cronograma](Cronograma actividades) 
   * [Casos de uso](Casos de uso)
      * [01 - Sign up](Sign up)
      * [02 - Sign in](Sign in)
