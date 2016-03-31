@@ -3,7 +3,7 @@ Definición Caso de Uso |Autor: Julio Poveda|
 :---------------------:|:--------:|
 Nombre caso de uso:|13 - Mostrar la información básica sobre una ciudad                 | 
 Actor: |Viajero                 | 
-Resumen:|El viajero puede seleccionar una ciudad para ver su información básica antes de agregarla a su itinerario                | 
+Resumen:|El viajero selecciona una ciudad para ver su información básica antes de agregarla a su itinerario                | 
 Precondición|El viajero debe tener su sesión iniciada en la aplicación              | 
 Curso básico de eventos: |1. El viajero selecciona la opción de crear itinerario|
  |2. El viajero selecciona un continente             | 
