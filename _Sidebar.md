@@ -34,7 +34,7 @@
   * [Diseño API Rest](Diseño API Rest)
      * [Recurso Viajero](Diseño API Rest ELEMENTO VIAJERO)
      * [Recurso Itinerario](Diseño API Rest ELEMENTO ITINERARIO)
-     * [Recurso Evento ](Diseño API Rest ELEMENTO EVENTO MANEJO)
+     * [Recurso Evento ](Diseño API Rest ELEMENTO EVENTO)
      * [Recurso Evento Viajero](Diseño API Rest ELEMENTO EVENTO VIAJERO)
      * [Recurso Ciudad](Diseño API Rest ELEMENTO CIUDAD)
      * [Recurso Foro](Diseño API Rest ELEMENTO FORO)
