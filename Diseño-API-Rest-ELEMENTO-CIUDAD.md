@@ -1,6 +1,6 @@
 **API REST DISEÑADA POR Julio Poveda**
 
-Algunos requests de éste recurso son:
+Los requests de éste recurso son:
 
 * Obtener la lista de las ciudades registradas en el sistema (GET)
 * Obtener la información básica de una ciudad dada su id (GET)
