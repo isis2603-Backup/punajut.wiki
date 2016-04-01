@@ -21,7 +21,7 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 <pre>
 [
   {
-    "ciudadesid" : 1,    /* Long */
+    "id" : 1,    /* Long */
     "nombre" : Londres,    /* String*/
     "descripcion" : ''  /* String */
     "clima" : ''  /* String */
@@ -30,7 +30,7 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
     "eventos" : []  /* Colección de registros de Evento */
     "imagenes" : []  /* Colección de imagenes de la ciudad */
   }, {
-    "ciudadesid" : 2,    /* Long */
+    "id" : 2,    /* Long */
     "nombre" : Nueva York,    /* String*/
     "descripcion" : ''  /* String */
     "clima" : ''  /* String */
