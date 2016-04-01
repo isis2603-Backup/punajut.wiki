@@ -5,6 +5,7 @@ Algunos requests de éste recurso son:
 * Obtener la lista de las ciudades registradas en el sistema (GET)
 * Obtener la información básica de una ciudad dada su id (GET)
 * Agregar una nueva ciudad al sistema (POST)
+* Actualiza la información de una ciudad dada su id (PUT)
 * Eliminar una ciudad del sistema (DELETE)
 
 Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
