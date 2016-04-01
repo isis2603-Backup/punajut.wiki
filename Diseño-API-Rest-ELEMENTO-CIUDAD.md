@@ -20,13 +20,21 @@ Método                | URI | Acción | Parámetros| Cuerpo| Retorno|
 <pre>
 [
   {
-    "id" : 1,    /* Long */
-    "viajero" : ''  /* String */
-    "comentario" : ''  /* String */
+    "nombre" : Londres,    /* String*/
+    "descripcion" : ''  /* String */
+    "clima" : ''  /* String */
+    "longitud" : ''  /* Long */
+    "latitud" : ''  /* Long */
+    "eventos" : []  /* Colección de registros de Evento */
+    "imagenes" : []  /* Colección de imagenes de la ciudad */
   }, {
-    "id" : 1,    /* Long */
-    "viajero" : ''  /* String */
-    "comentario" : ''  /* String */
+    "nombre" : Nueva York,    /* String*/
+    "descripcion" : ''  /* String */
+    "clima" : ''  /* String */
+    "longitud" : ''  /* Long */
+    "latitud" : ''  /* Long */
+    "eventos" : []  /* Colección de registros de Evento */
+    "imagenes" : []  /* Colección de imagenes de la ciudad */
   } /* Otros itinerarios públicos */
 ]
 </pre>
