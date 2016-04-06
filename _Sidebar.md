@@ -43,7 +43,7 @@
   * [Reflexión ciclo 2](Reflexion ciclo 2)
 
 * Ciclo 3
-  * [Diagramas de secuencia](Nuevos requerimientos)
+  * [Diagramas de secuencia](Diagramas de secuencia)
   * [Diseño e implementación lógica](Diseño e implementacion logica)
   * [Diseño persistencia](Diseño persistencia)
 
