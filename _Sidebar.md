@@ -45,7 +45,6 @@
 * Ciclo 3
   * [Diagramas de secuencia](Diagramas de secuencia)
   * [Diagrama de la base de datos](Diagrama de la base de datos)
-  * [Diseño persistencia](Diseño persistencia)
 
 
 
