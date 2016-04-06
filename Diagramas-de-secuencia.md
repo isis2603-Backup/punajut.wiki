@@ -1,1 +1,1 @@
-Definir al menos 1 requerimiento nuevo por cada integrante
+Diagramas de secuencia de los requerimientos
