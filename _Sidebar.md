@@ -44,7 +44,7 @@
 
 * Ciclo 3
   * [Diagramas de secuencia](Diagramas de secuencia)
-  * [Diseño e implementación lógica](Diseño e implementacion logica)
+  * [Diagrama de la base de datos](Diagrama de la base de datos)
   * [Diseño persistencia](Diseño persistencia)
 
 
