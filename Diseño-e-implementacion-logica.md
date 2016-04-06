@@ -1,1 +1,0 @@
-Cada persona diseña e implementa lo correspondiente a sus requerimientos. Hay que subir los diagramas de secuencias de los requerimientos (elaborarlos usando genmymodel).
