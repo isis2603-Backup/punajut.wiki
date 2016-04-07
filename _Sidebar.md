@@ -44,13 +44,13 @@
 
 * Ciclo 3
   * [Diagramas de secuencia](Diagramas de secuencia)
-     * [Diagramas de secuencias requerimientos RECURSO VIAJERO - Juan Pablo Gonzalez](Diagramas de secuencias  requerimientos RECURSO VIAJERO)
-     * [Diagramas de secuencias requerimientos RECURSO ITINERARIO - Maria Arevalo](Diagramas de secuencias requerimientos RECURSO ITINERARIO)
-     * [Diagramas de secuencias requerimientos RECURSO VISITA CIUDAD - Ricardo Angel](Diagramas de secuencias requerimientos RECURSO VISITA CIUDAD)
-     * [Diagramas de secuencias requerimientos RECURSO CIUDAD - Julio Poveda](Diagramas de secuencias requerimientos RECURSO CIUDAD)
-     * [Diagramas de secuencias requerimientos RECURSO EVENTO VIAJERO - Sofía Hernández](Diagramas de secuencias requerimientos RECURSO EVENTO VIAJERO)
-     * [Diagramas de secuencias requerimientos RECURSO EVENTO - Rafael Cárdenas](Diagramas de secuencias requerimientos RECURSO EVENTO)
-     * [Diagrama de la base de datos](Diagrama de la base de datos)
+     * [RECURSO VIAJERO](Diagramas de secuencias  requerimientos RECURSO VIAJERO)
+     * [RECURSO ITINERARIO](Diagramas de secuencias requerimientos RECURSO ITINERARIO)
+     * [RECURSO VISITA CIUDAD](Diagramas de secuencias requerimientos RECURSO VISITA CIUDAD)
+     * [RECURSO CIUDAD](Diagramas de secuencias requerimientos RECURSO CIUDAD)
+     * [RECURSO EVENTO VIAJERO](Diagramas de secuencias requerimientos RECURSO EVENTO VIAJERO)
+     * [RECURSO EVENTO](Diagramas de secuencias requerimientos RECURSO EVENTO)
+  * [Diagrama de la base de datos](Diagrama de la base de datos)
 
 
 
