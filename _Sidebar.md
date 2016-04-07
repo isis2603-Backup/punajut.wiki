@@ -44,12 +44,12 @@
 
 * Ciclo 3
   * [Diagramas de secuencia](Diagramas de secuencia)
-     * [RECURSO VIAJERO](Diagramas de secuencias  requerimientos RECURSO VIAJERO)
-     * [RECURSO ITINERARIO](Diagramas de secuencias requerimientos RECURSO ITINERARIO)
-     * [RECURSO VISITA CIUDAD](Diagramas de secuencias requerimientos RECURSO VISITA CIUDAD)
-     * [RECURSO CIUDAD](Diagramas de secuencias requerimientos RECURSO CIUDAD)
-     * [RECURSO EVENTO VIAJERO](Diagramas de secuencias requerimientos RECURSO EVENTO VIAJERO)
-     * [RECURSO EVENTO](Diagramas de secuencias requerimientos RECURSO EVENTO)
+     * [Recurso Viajero](Diagramas de secuencias  requerimientos RECURSO VIAJERO)
+     * [Recurso Itinerario](Diagramas de secuencias requerimientos RECURSO ITINERARIO)
+     * [Recurso Visita Ciudad](Diagramas de secuencias requerimientos RECURSO VISITA CIUDAD)
+     * [Recurso Ciudad](Diagramas de secuencias requerimientos RECURSO CIUDAD)
+     * [Recurso Evento Viajero](Diagramas de secuencias requerimientos RECURSO EVENTO VIAJERO)
+     * [Recurso Evento](Diagramas de secuencias requerimientos RECURSO EVENTO)
   * [Diagrama de la base de datos](Diagrama de la base de datos)
 
 
