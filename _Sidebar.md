@@ -44,7 +44,7 @@
 
 * Ciclo 3
   * [Diagramas de secuencia](Diagramas de secuencia)
-     * [Recurso Viajero](Diagramas de secuencias  requerimientos RECURSO VIAJERO)
+     * [Recurso Viajero](Diagramas de secuencias requerimientos RECURSO VIAJERO)
      * [Recurso Itinerario](Diagramas de secuencias requerimientos RECURSO ITINERARIO)
      * [Recurso Visita Ciudad](Diagramas de secuencias requerimientos RECURSO VISITA CIUDAD)
      * [Recurso Ciudad](Diagramas de secuencias requerimientos RECURSO CIUDAD)
