@@ -12,7 +12,7 @@
 
 4.Petición de actualizar la información de una ciudad
 
-En desarrollo.
+![PUT api/ciudades/1](https://api.genmymodel.com/projects/1a5d8506-62f6-40ce-a846-92dd871cfe1b/diagrams/_NXYPMwXDEeaCaNzs6cfLZA/jpeg)
 
 5.Petición de eliminar una ciudad
 
