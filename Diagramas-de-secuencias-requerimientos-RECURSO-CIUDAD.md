@@ -9,3 +9,12 @@
 3.Petición de crear una ciudad:
 
 ![POST api/ciudades](https://api.genmymodel.com/projects/bf427afa-6e39-4e12-b421-e7f3a9767087/diagrams/_NXYPMwXDEeaCaNzs6cfLZA/jpeg)
+
+4.Petición de actualizar la información de una ciudad
+
+En desarrollo.
+
+5.Petición de eliminar una ciudad
+
+![DELETE api/ciudades/1](https://api.genmymodel.com/projects/21a1495e-4ef3-48ea-9561-2105b7f2e630/diagrams/_NXYPMwXDEeaCaNzs6cfLZA/jpeg)
+
