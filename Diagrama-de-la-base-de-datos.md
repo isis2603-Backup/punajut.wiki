@@ -4,3 +4,4 @@
 
 **Diagrama de la base de datos**
 
+![Diagrama de la base de datos 2](https://api.genmymodel.com/projects/_7yypkAYvEeaCaNzs6cfLZA/diagrams/_7yypkgYvEeaCaNzs6cfLZA/jpeg)
