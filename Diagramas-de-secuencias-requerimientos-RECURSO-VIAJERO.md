@@ -6,9 +6,9 @@
 
 ![GET api/Viajeros/1](https://api.genmymodel.com/projects/9c5635ea-1b24-480a-8e29-84c09bf76ab2/diagrams/_ylu5swcXEeaCaNzs6cfLZA/jpeg)
 
-3.Petición de crear una ciudad:
+3.Petición de crear un viajero:
 
-![POST api/ciudades](https://api.genmymodel.com/projects/bf427afa-6e39-4e12-b421-e7f3a9767087/diagrams/_NXYPMwXDEeaCaNzs6cfLZA/jpeg)
+![POST api/viajeros](https://api.genmymodel.com/projects/7d401c7d-2d09-4b26-a97c-653fa9a3e511/diagrams/_ylu5swcXEeaCaNzs6cfLZA/jpeg)
 
 4.Petición de actualizar la información de una ciudad
 
