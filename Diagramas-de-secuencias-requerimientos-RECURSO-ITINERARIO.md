@@ -4,5 +4,5 @@
 2.Petición de retornar el itinerario con el id dado:
 ![](https://api.genmymodel.com/projects/4c1673e5-11e6-48b8-ab56-bdc547fe2523/diagrams/_j1WEA-fVEDOfhKzDeYNZeQ/jpeg)
 
-3. Petición de crear un itinerario
+3Petición de crear un itinerario
 ![](https://api.genmymodel.com/projects/2150cf96-6574-4da9-bdd8-d0869174e63b/diagrams/_j1WEA-fVEDOfhKzDeYNZeQ/jpeg)
