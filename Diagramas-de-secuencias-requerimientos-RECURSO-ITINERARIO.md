@@ -9,3 +9,6 @@
 
 4.Actualizar la información de un itinerario
 ![](https://api.genmymodel.com/projects/9441ea96-ac81-4741-843d-6ec64bfad9aa/diagrams/_j1WEA-fVEDOfhKzDeYNZeQ/jpeg)
+
+5.Eliminar ciudad
+![](https://api.genmymodel.com/projects/7d17fa38-9061-4a5b-ade6-8374570e4bbe/diagrams/_j1WEA-fVEDOfhKzDeYNZeQ/jpeg)
