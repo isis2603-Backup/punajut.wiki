@@ -52,6 +52,7 @@
      * [Recurso Evento Viajero](Diagramas de secuencias requerimientos RECURSO EVENTO VIAJERO)
      * [Recurso Evento](Diagramas de secuencias requerimientos RECURSO EVENTO)
   * [Diagrama de la base de datos](Diagrama de la base de datos)
+  * [Matriz de trazabilidad de requerimientos](Matriz de trazabilidad de requerimientos)
 
 
 
