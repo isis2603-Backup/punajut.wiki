@@ -1,2 +1,5 @@
 Petición get itinerarios de un viajero dado un id 
 ![](https://api.genmymodel.com/projects/_s13nYOuNEeWNQa-ijAl65Q/diagrams/_j1WEA-fVEDOfhKzDeYNZeQ/jpeg)
+
+2.Petición de retornar el itinerario con el id dado:
+![](https://api.genmymodel.com/projects/4c1673e5-11e6-48b8-ab56-bdc547fe2523/diagrams/_j1WEA-fVEDOfhKzDeYNZeQ/jpeg)
