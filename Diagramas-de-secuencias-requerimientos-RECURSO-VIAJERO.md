@@ -14,7 +14,7 @@
 
 ![PUT api/ciudades/1](https://api.genmymodel.com/projects/1a5d8506-62f6-40ce-a846-92dd871cfe1b/diagrams/_NXYPMwXDEeaCaNzs6cfLZA/jpeg)
 
-5.Petición de eliminar una ciudad
+5.Petición de eliminar una viajero
 
-![DELETE api/ciudades/1](https://api.genmymodel.com/projects/21a1495e-4ef3-48ea-9561-2105b7f2e630/diagrams/_NXYPMwXDEeaCaNzs6cfLZA/jpeg)
+![DELETE api/viajeros/1](https://api.genmymodel.com/projects/509a88a2-5037-4f2d-85b1-cec00f22e14f/diagrams/_ylu5swcXEeaCaNzs6cfLZA/jpeg)
 
