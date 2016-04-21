@@ -6,3 +6,9 @@
 
 3.Petición de crear un evento:
 ![](https://api.genmymodel.com/projects/33bb200f-345a-4a6a-bd1e-7c488079027d/diagrams/_eKlUIwZnEeaCaNzs6cfLZA/jpeg)
+
+
+4.Petición de actualizar la información de un evento:
+
+5.Petición de eliminar un evento:
+![](https://api.genmymodel.com/projects/db810ff1-6a3b-48e9-b8b5-e2e4853e8589/diagrams/_eKlUIwZnEeaCaNzs6cfLZA/jpeg)
