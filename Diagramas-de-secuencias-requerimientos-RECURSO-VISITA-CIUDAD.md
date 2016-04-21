@@ -12,7 +12,7 @@
 
 4.Petición de actualizar la información de una visita
 
-![](https://api.genmymodel.com/projects/1a5d8506-62f6-40ce-a846-92dd871cfe1b/diagrams/_NXYPMwXDEeaCaNzs6cfLZA/jpeg)
+![](https://api.genmymodel.com/projects/94448b14-3203-43eb-a907-430a2285f28a/diagrams/_ylu5swcXEeaCaNzs6cfLZA/png)
 
 5.Petición de eliminar una visita
 
