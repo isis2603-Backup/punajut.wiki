@@ -10,9 +10,9 @@
 
 ![POST api/viajeros](https://api.genmymodel.com/projects/7d401c7d-2d09-4b26-a97c-653fa9a3e511/diagrams/_ylu5swcXEeaCaNzs6cfLZA/jpeg)
 
-4.Petición de actualizar la información de una ciudad
+4.Petición de actualizar la información de un viajero
 
-![PUT api/ciudades/1](https://api.genmymodel.com/projects/1a5d8506-62f6-40ce-a846-92dd871cfe1b/diagrams/_NXYPMwXDEeaCaNzs6cfLZA/jpeg)
+![PUT api/ciudades/1](https://api.genmymodel.com/projects/5806af5f-7b29-4bc6-9f6f-554bb17b7649/diagrams/_ylu5swcXEeaCaNzs6cfLZA/jpeg)
 
 5.Petición de eliminar una viajero
 
