@@ -1,5 +1,5 @@
 
-Definición Caso de Uso |Autor: Ricardo Angel|  
+Definición Caso de Uso |Autor:|  
 :---------------------:|:--------:|
 Nombre caso de uso: |  03 - Crear itinerario    | 
 Actor: |    Viajero             | 
