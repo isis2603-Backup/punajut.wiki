@@ -1,4 +1,4 @@
-Definición Caso de Uso |Autor: Ricardo Angel|  
+Definición Caso de Uso |Autor:|  
 :---------------------:|:--------:|
 Nombre caso de uso: |     12 - Ver y publicar en foro      | 
 Actor: |     Usuario      | 
