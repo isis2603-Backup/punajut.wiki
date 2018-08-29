@@ -1,5 +1,5 @@
 
-Definición Caso de Uso |Autora: María Arévalo|  
+Definición Caso de Uso |Autor:|  
 :---------------------:|:--------:|
 Nombre caso de uso: |    06 - Buscar actividad             | 
 Actor: |   Viajero              | 
