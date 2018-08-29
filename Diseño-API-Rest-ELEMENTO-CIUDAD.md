@@ -1,4 +1,4 @@
-**API REST DISEÑADA POR Julio Poveda**
+**API REST**
 
 Los requests de éste recurso son:
 
