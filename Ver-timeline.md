@@ -1,5 +1,5 @@
 
-Definición Caso de Uso |Autor: Rafael Cárdenas|  
+Definición Caso de Uso |Autor:|  
 :---------------------:|:--------:|
 Nombre caso de uso: |       11 - ver timeline          | 
 Actor: |     usuario            | 
