@@ -1,4 +1,4 @@
-Definición Caso de Uso |Autor: Ricardo Andres Angel Villadiego|  
+Definición Caso de Uso |Autor:|  
 :---------------------:|:--------:|
 Nombre caso de uso: | Cerrar una discusion| 
 Actor: | usuario/viajero y MOD| 
