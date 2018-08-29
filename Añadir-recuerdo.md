@@ -1,5 +1,5 @@
 
-Definición Caso de Uso |Autora:|  
+Definición Caso de Uso |Autor:|  
 :---------------------:|:--------:|
 Nombre caso de uso: | 08 -   Añadir recuerdo              | 
 Actor: |        Usuario         | 
