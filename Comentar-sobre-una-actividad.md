@@ -1,5 +1,5 @@
 
-Definición Caso de Uso |Autor: Julio Poveda|  
+Definición Caso de Uso |Autor:|  
 :---------------------:|:--------:|
 Nombre caso de uso:|13 - Comentar sobre una actividad                 | 
 Actor: |Usuario                 | 
