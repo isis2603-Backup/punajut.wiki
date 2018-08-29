@@ -1,5 +1,5 @@
 
-Definición Caso de Uso |Autora: Sofía Hernández|  
+Definición Caso de Uso |Autora:|  
 :---------------------:|:--------:|
 Nombre caso de uso: | 08 -   Añadir recuerdo              | 
 Actor: |        Usuario         | 
